@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Machine learning, also called automatic learning, according to Arthur Samuel in 1959, gives "computers the ability to learn without being explicitly programmed." [["[1]"]](https://en.wikipedia.org/wiki/Machine_learning)
+Machine learning, also called automatic learning, according to Arthur Samuel in 1959, gives "computers the ability to learn without being explicitly programmed." [[[1]]](https://en.wikipedia.org/wiki/Machine_learning)
 
 Andrew NG seems to rather saying without being **apparently** explicitaly programmed. [[2]],
 (https://pt.coursera.org/learn/machine-learning), [[3]](http://www.andrewng.org/)

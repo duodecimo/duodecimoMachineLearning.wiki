@@ -4,7 +4,7 @@
 
 Machine learning, also called automatic learning, according to Arthur Samuel in 1959, gives "computers the ability to learn without being explicitly programmed." [1]
 
-Andrew NG seems to prefer saying without being **aparently** explicitaly programmed. [2]
+Andrew NG seems to prefer saying without being **apparently** explicitaly programmed. [2]
 
 Take a little child, for example. One points objects to them, and says things like: - "Look, a dog!", and then, - "Look, a car!", and so on. A little while further, the child begins to mention the objects when they see them. The child learned the name of the objects and is able to classify the objects to a certain extent.
 

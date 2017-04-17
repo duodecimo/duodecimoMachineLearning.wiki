@@ -3,7 +3,8 @@
 Table of contents:
 
 [[1 How to use CIFAR-10 dataset| cifar10Howto]]
-[[2 The nearest neighbourg algorithm| nnNeighbourg]]
+
+[[1 The nearest neighbourg algorithm| nnNeighbourg]]
 
 
 ## Introduction

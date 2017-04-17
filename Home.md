@@ -1,6 +1,12 @@
 # Duodécimo Machine Learning
 
+Table of contents:
+
+1 [[The nearest neighbourg algorithm| nnNeighbourg]]
+
+
 ## Introduction
+
 
 Machine learning, also called automatic learning, according to Arthur Samuel in 1959, gives "computers the ability to learn without being explicitly programmed." [[[1]]](https://en.wikipedia.org/wiki/Machine_learning)
 

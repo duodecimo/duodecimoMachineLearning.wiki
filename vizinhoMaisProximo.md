@@ -1,7 +1,7 @@
 [[retornar ao inicio| Inicio]]
 
 
-#O algoritmo do vizinho mais próximo (The nearest neighbourg algorithm)
+# O algoritmo do vizinho mais próximo (The nearest neighbourg algorithm)
 
 
 ## Sobre o algoritmo do vizinho mais próximo

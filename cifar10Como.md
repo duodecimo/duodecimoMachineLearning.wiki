@@ -1,4 +1,4 @@
-[[retornar ao início|Casa]]
+[[retornar ao início|Inicio]]
 
 
 # Como e porque utilizar o conjunto de dados Cifar-10
@@ -26,5 +26,4 @@ Cda arquivo contém 10000 destas "linhas" de 3073-byte de imagens, apesar de nã
 Existe ainda um outro arquivo, chamado batches.meta.txt. É um arquivo ASCII que mapeia os labels numéricos no intervalo 0-9 para nomes de classe significativos. è simplesmente uma lista dos nomes das 10 classes, uma em cada linha. O nome da classe na linha i corresponde ao label numero i.
 
 
-[[retornar ao início|Casa]]
-
+[[retornar ao início|Inicio]]

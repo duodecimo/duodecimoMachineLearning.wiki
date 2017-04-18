@@ -1,5 +1,6 @@
 [[retornar ao inicio| Inicio]]
 
+
 #O algoritmo do vizinho mais próximo (The nearest neighbourg algorithm)
 
 

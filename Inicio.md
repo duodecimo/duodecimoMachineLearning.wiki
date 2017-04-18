@@ -2,7 +2,7 @@
 
 ## Tabela de conteúdo:
 
-1. [[Home | Casa]]
+1. [[Inicio | Inicio]]
 
 1. [[Como utilizar o conjunto de dados CIFAR-10| cifar10Como]]
 

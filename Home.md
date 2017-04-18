@@ -1,4 +1,4 @@
-# Duodécimo Machine Learning
+# Machine Learning
 
 ## Table of contents:
 

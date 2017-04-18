@@ -1,4 +1,4 @@
-# Duodécimo Aprendizagem de Máquina
+# Aprendizagem de Máquina
 
 ## Tabela de conteúdo:
 

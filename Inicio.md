@@ -37,15 +37,15 @@ Cientistas da computação vê tentando várias abordagens para realizar reconhe
 
 Imagine um gráfico cartesiano (em azul).
 Imagine a ocorrência de dois grupos de valores, os pontos verdes e os vermelhos.
-[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|width=200px|height=200px|aligh=center|alt=clusters01]]
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|width=200px|height=200px|align=center|alt=clusters01]]
 
 Então, você traça uma linha preta para separar os dois grupos de valores.
-[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation02.png|width=200px|height=200px|aligh=center|alt=clusters02]]
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation02.png|width=200px|height=200px|align=center|caption=Figura 2|alt=clusters02]]
 
 É preciso girar o sentido da linha separadora para uma posição mais adequada.
-[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation03.png|width=200px|height=200px|aligh=center|alt=clusters03]]
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation03.png|width=200px|height=200px|align=center|alt=clusters03]]
 
 Você vê que apenas girar não é suficiente para a melhor seperação. Deslocar a linha separadora permite melhor resultado.
-[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation04.png|width=200px|height=200px|aligh=center|alt=clusters04]]
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation04.png|width=200px|height=200px|align=center|alt=clusters04]]
 
 

@@ -37,4 +37,4 @@ Cientistas da computação vê tentando várias abordagens para realizar reconhe
 
 Imagine um gráfico cartesiano (em azul).
 Imagine a ocorrência de dois grupos de valores, os pontos verdes e os vermelhos.
-[[https://github.com/duodecimo/duodecimoMachineLearning/images/cartesianClustersSeparation01.png|alt=clusters01]]
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|alt=clusters01]]

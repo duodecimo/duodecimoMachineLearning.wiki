@@ -25,7 +25,7 @@ Andrew NG parece preferir dizer:
 
 Aprendizagem de máquina é aplicada em várias atividades, vejamos alguns exemplos.
 
-* **Sistemas de recomendação**. Utilizados por sítes de venda, como a Amazon, para recomendar compras
+* **Sistemas de recomendação** :+1: . Utilizados por sítes de venda, como a Amazon, para recomendar compras
 baseadas nas escolhas dos usuários comparados mútuamente. Ou em serviços de _stream_, como o Netflix ou o Prime. Observem a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar tambem do filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de um filme é determinada por fatores muito mais profundos. Pode ser a música do filme, o estilo do diretor, os atores, seus desempenhos, o estilo da narrativa. E ainda é preciso classificar usuários como de gosto semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B. Em sintese, são tantos fatores a considerar que fica muito difícl criar uma formula cheia de calculo.
 
 * **Carros semi e auto dirigíveis** :car:. Empresas como o Google, Tesla, Uber, para mencionar algumas, já 

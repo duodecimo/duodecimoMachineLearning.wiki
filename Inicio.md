@@ -23,6 +23,28 @@ Andrew NG parece preferir dizer:
 >sem terem sido **aparentemente** específicmante programados.
 >[[[2]]] (https://pt.coursera.org/learn/machine-learning), [[[3]]](http://www.andrewng.org/)
 
+Aprendizagem de máquina é aplicada em várias atividades, vejamos alguns exemplos.
+
+* **Sistemas de recomendação**. Utilizados por sítios de venda, como a Amazon, para recomendar compras
+baseadas nas escolhas dos usuários comparados mútuamente. Ou em serviços de _stream_, como o Netflix. Observem
+a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar tambem do
+filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de um filme
+é determinada por fatores muito mais profundos. Pode ser a música do filme, o estilo do diretor, o desempenho dos atores, o estilo da narrativa. E ainda é preciso classificar usuários como de gosto semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B. Em sintese, são tantos fatores a
+considerar que fica muito difícl criar uma formula de calculo.
+
+* **Carros semi e auto dirigíveis**. Empresas como o Google, Tesla, Uber, para mencionar algumas, já 
+estão testando carros semi ou auto dirigíveis em algumas cidades. Dirigir é uma atividade complexa, que
+precisa levar em consideração um grande número de fatores. Um programa de computador que deseja _aprender_
+a dirigir, de maneira semelhante a como um ser humano aprende, deve levar em consideração a observação visual
+da estrada, deve prever as ações de outros motoristas, deve observar a sinalização, deve considerar informações
+sonoras. A lista de fatores que influenciam cada ação de acelerar, reduzir, parar, controlar o volante, etc, é
+muito grande.
+
+* **Diagnóstico de efermidades, como o câncer**. Muitas doenças graves, se diagnósticadas a tempo, podem ser tratadas com mais eficiência, evitando danos mais graves e óbitos precoces. Recentemente uma série de televisão
+chamada **House** fez bastante sucesso. Mostrava as atividades de uma equipe de diagnóstico em um grande hospital, sempre deixando bastante evidente que, as chances de diagnosticar certas patologias são muito dependentes da capacidade do especialista. Por mais que estude, pelas limitações humanas, um médico não consegue abarcar tudo que seria bom saber. Um programa de computador capaz de aprender, na presença de dados históricos, pode atingir um nível de aprendizado sem precedentes.
+
+* **Detecção de atividades fraudulentas na Internet**. Sites de serviços, como bancos, sites de venda, são muito visados por fraudadores. Programas que podem aprender a identificar ações fraudulentas possuem grande demanda.
+
 ## Classificando objetos
 
 Olhe por exemplo uma criança pequena. Alguém aponta um objeto para ela e diz algo como: "Olhe, um au-au!", ou então, - "Alí, um carro!", e assim por diante. Algum tempo depois, a criança começa a mencionar o nome dos objetos quando os vê. A criança aprendeu o nome dos objetos e é capaz de classificá-los com sucesso até certo ponto.

@@ -1,5 +1,7 @@
 # Aprendizagem de Máquina
 
+***
+
 ## Tabela de conteúdo:
 
 1. [[Inicio | Inicio]]
@@ -12,10 +14,14 @@
 ## Introdução
 
 
-Aprendizagem de máquina, também chamada de aprendizagem automática, de acordo com Arthur Samuel em 1959, dota "computadores com a habilidade de aprender sem terem sido específicamente programados." [[[1]]](https://en.wikipedia.org/wiki/Machine_learning)
+Aprendizagem de máquina, também chamada de aprendizagem automática, de acordo com Arthur Samuel em 1959, 
+>dota computadores com a habilidade de aprender 
+>sem terem sido específicamente programados.
+>[[[1]]](https://en.wikipedia.org/wiki/Machine_learning)
 
-Andrew NG parece preferir dizer sem terem sido **aparentemente** específicmante programamdos. [[[2]]]
-(https://pt.coursera.org/learn/machine-learning), [[[3]]](http://www.andrewng.org/)
+Andrew NG parece preferir dizer:
+>sem terem sido **aparentemente** específicmante programados.
+>[[[2]]] (https://pt.coursera.org/learn/machine-learning), [[[3]]](http://www.andrewng.org/)
 
 ## Classificando objetos
 

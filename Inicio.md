@@ -25,25 +25,25 @@ Andrew NG parece preferir dizer:
 
 Aprendizagem de máquina é aplicada em várias atividades, vejamos alguns exemplos.
 
-* **Sistemas de recomendação**. Utilizados por sítios de venda, como a Amazon, para recomendar compras
-baseadas nas escolhas dos usuários comparados mútuamente. Ou em serviços de _stream_, como o Netflix. Observem
-a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar tambem do
-filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de um filme
-é determinada por fatores muito mais profundos. Pode ser a música do filme, o estilo do diretor, o desempenho dos atores, o estilo da narrativa. E ainda é preciso classificar usuários como de gosto semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B. Em sintese, são tantos fatores a
-considerar que fica muito difícl criar uma formula de calculo.
+* **Sistemas de recomendação**. Utilizados por sítes de venda, como a Amazon, para recomendar compras
+baseadas nas escolhas dos usuários comparados mútuamente. Ou em serviços de _stream_, como o Netflix ou o Prime. Observem a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar tambem do filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de um filme é determinada por fatores muito mais profundos. Pode ser a música do filme, o estilo do diretor, os atores, seus desempenhos, o estilo da narrativa. E ainda é preciso classificar usuários como de gosto semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B. Em sintese, são tantos fatores a considerar que fica muito difícl criar uma formula cheia de calculo.
 
 * **Carros semi e auto dirigíveis**. Empresas como o Google, Tesla, Uber, para mencionar algumas, já 
-estão testando carros semi ou auto dirigíveis em algumas cidades. Dirigir é uma atividade complexa, que
-precisa levar em consideração um grande número de fatores. Um programa de computador que deseja _aprender_
-a dirigir, de maneira semelhante a como um ser humano aprende, deve levar em consideração a observação visual
-da estrada, deve prever as ações de outros motoristas, deve observar a sinalização, deve considerar informações
-sonoras. A lista de fatores que influenciam cada ação de acelerar, reduzir, parar, controlar o volante, etc, é
-muito grande.
+estão testando, na prática em em tempo real,  carros semi ou auto dirigíveis, em algumas cidades. Dirigir é uma atividade complexa, que precisa levar em consideração um grande número de fatores. Um programa de computador que deseja _aprender_ a dirigir, de maneira semelhante a como uma pessoa aprende, deve ser capaz de levar em consideração a observação visual da estrada, deve prever as ações de outros motoristas, deve observar a sinalização, deve considerar informações sonoras. A lista de fatores que influenciam cada ação de acelerar, reduzir, parar, controlar o volante, etc, é muito grande. Imagine se tivéssemos que ensinar uma pessoa a dirigir, mas que esta pessoa nunca andou de carro, mem mesmo sabe o que é um carro. E se tivéssemos que ensinar 
+dentro de uma sala, sem prática, sem imagens, só descrevendo o que pode acontecer, o que deve ser feito diante de cada evento ... Seria uma tarefa talvez impossível. Em termos de computação, isto seria programar específicamente para a realização de uma tarefa. Por outro lado, na verdade as pessoas aprendem inicialmente observando alguma outra pessoa dirigir. Depois, começam a praticar, em geral em um local especialmente seguro, e cometem erros, e aprendem com estes erros. O equivalente disto para um programa de computador seria aprender observando filmes de alguem dirigindo, e depois simular o ato de dirigir começando em um ambiente virtual, até conseguir igualar, e se possível ter desempenho melhor, do que os motoristas observados. Isto seria um programa aprendendo algo sem ter sido específicamente instruído sobre o que fazer exatamente.
 
 * **Diagnóstico de efermidades, como o câncer**. Muitas doenças graves, se diagnósticadas a tempo, podem ser tratadas com mais eficiência, evitando danos mais graves e óbitos precoces. Recentemente uma série de televisão
-chamada **House** fez bastante sucesso. Mostrava as atividades de uma equipe de diagnóstico em um grande hospital, sempre deixando bastante evidente que, as chances de diagnosticar certas patologias são muito dependentes da capacidade do especialista. Por mais que estude, pelas limitações humanas, um médico não consegue abarcar tudo que seria bom saber. Um programa de computador capaz de aprender, na presença de dados históricos, pode atingir um nível de aprendizado sem precedentes.
+chamada **House** fez bastante sucesso. Mostrava as atividades de uma equipe de diagnóstico em um grande hospital, sempre deixando bastante evidente que, as chances de diagnosticar certas patologias são muito dependentes da capacidade do especialista. Por mais que estude, pelas limitações humanas, um médico não consegue aprender tudo que seria bom saber. Um programa de computador capaz de aprender, na presença de dados históricos, pode atingir níveis de conhecimentos sem precedentes.
 
 * **Detecção de atividades fraudulentas na Internet**. Sites de serviços, como bancos, sites de venda, são muito visados por fraudadores. Programas que podem aprender a identificar ações fraudulentas possuem grande demanda.
+
+## Aprendizagem pela observação
+
+Podemos dizer que a aprendizagem de máquina se situa na fronteira da computação e da estatística. A estatística é a ciência especializada em coletar, observar, classificar e determinar ações pela análise de dados. Utiliza bastante os conhecimentos de probabilidade para isso.
+
+Aprender por observação demanda quantidades muito grandes de dados históricos, que _mostrem_ claramente o que deve ser feito, com exemplos tanto de sucessos, como de fracassos.
+
+Uma observação aquí, com relação a graduação de engenharia da computação, é que naturalmente são cursos que estudam computação e estatística, com uma noção de matemática básica bastante completa.
 
 ## Classificando objetos
 

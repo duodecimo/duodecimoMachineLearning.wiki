@@ -78,3 +78,5 @@ Você vê que apenas girar não é suficiente para a melhor seperação. Desloca
 
 
 [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/formula.png|align=center|alt=formula]]
+
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/formula2.png|align=center|alt=formula2]]

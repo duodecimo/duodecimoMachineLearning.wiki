@@ -16,11 +16,11 @@ Imagens são armazenadas em um computador como um conjunto de pixels. Uma das ma
 
 Observe uma imagem:
 
-[2001](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/2001Monkey.png)
+![2001](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/2001Monkey.png)
 
 Ao ser digitalizada, se transforma em uma fila de bytes:
 
-[bytes](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/filaDeBytes.png)
+![bytes](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/filaDeBytes.png)
 
 
 [[retornar ao inicio| Inicio]]

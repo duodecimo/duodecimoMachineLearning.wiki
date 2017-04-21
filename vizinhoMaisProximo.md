@@ -83,4 +83,19 @@ Porém, se somarmos as diferenças absolutas, no caso das imagens com os dois pr
 
 Agora sim, faz sentido, as imagens com os dois primeros bytes diferentes resultam em uma distância maior que as imagens com o primeiro byte diferente, e as imagens iguais, resultam na menor distancia, **0**. :v:
 
+## Hora de estudar código Java e testar
+
+A classe [NearestNeighbourgh.java](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/cifar10MachineLearnigCodes/src/ml/NearestNeighbourgh.java) :mouse: está neste repositório git, e utiliza de forma importante a classe [Cifar10Utils.java](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/cifar10MachineLearnigCodes/src/cifar10/Cifar10Utils.java) :mouse:.
+
+Para ver e estudar o código basta clicar nos links acima. Recomenda-se fortemente começar lendo e estudando a classe Cifar10Utils.java, e em seguida a classe NearestNeighbourgh.java. Ambas estão bem comentadas e trazem explicações importantes tanto no aspecto dos dados a serem utilizados, com relação ao algoritmo e também explicações relativas ao código Java.
+
+Em seguida, vamos ver como clonar o projeto utilizando o Netbeans IDE para rodar o código.
+
+Eis um exemplo de resultado obtido ao rodar o NearestNeighbourgh utilizando 100% dos dados do CIFAR-10:
+```
+Accuracy = 38.59% in 10000
+CONSTRUÍDO COM SUCESSO (tempo total: 100 minutos 47 segundos)
+```
+
+
 [[retornar ao inicio| Inicio]]

@@ -7,7 +7,11 @@
 ## Sobre o algoritmo do vizinho mais próximo
 
 
-O algoritmo do vizinho mais próximo, chamado também de nn (nearest neighbourg, em inglês) vai ser o primeiro a ser apresentado. Vamos construir um programa destinado a classificar imagens. O nn não é considerado suficientemente eficiente para realizar classificação de imagens com suficiente desempenho. Não quer dizer que seja inútil, na verdade, pode ter uso prático em outras atividades. Mas, em se tratando de reconhecer imagens, pode ser muito útil: as operações que ele realiza nos dados das imagens são de  baixa complexidade. Desta forma, o nn permite introduzir código para obter os dados de imagens a partir de arquivos, e código capaz de operar nestas grandes quantidades de dados. É um primeiro passo para aprender a desenvolver algoritmos mais eficientes, como redes neurais convolucionais.
+O algoritmo do vizinho mais próximo, chamado também de nn (nearest neighbourg, em inglês) vai ser o primeiro a ser apresentado. Vamos construir um programa destinado a classificar imagens. O nn não apresenta desempenho razoável para realizar classificação de imagens. Não quer dizer que seja inútil, na verdade, pode ter uso prático com bons resultados em outras atividades.
+A vantagem de começar por ele é que as operações que ele realiza nos dados das imagens são de  baixa complexidade. Desta forma, o nn vai nos permitir introduzir código para obter os dados de imagens a partir de arquivos, e código capaz de operar nestas grandes quantidades de dados. É um primeiro passo para aprender a desenvolver algoritmos mais eficientes, como redes neurais convolucionais.
 
+## Imagens digitais
+
+Imagens são armazenadas em um computador como um conjunto de pixels. Cada pixel é um ponto da imagem, representando uma cor. Todas as cores são obtidas pela combinação de tres cores primárias : vermelho, verde e azul. Uma cor portanto é codificada através de tres numeros inteiros, que variam de 0 a 255, e que determinam o peso de cada uma das tres cores citadas.
 
 [[retornar ao inicio| Inicio]]

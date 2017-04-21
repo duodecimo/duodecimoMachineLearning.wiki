@@ -75,3 +75,6 @@ Você vê que apenas girar não é suficiente para a melhor seperação. Desloca
 | Figura 1 | Figura 2 | Figura 3 | Figura 4 |
 | :---:    | :---:    | :---:    | :---:    |
 | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|width=200px|height=200px|align=center|alt=clusters01]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation02.png|width=200px|height=200px|alt=clusters02]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation03.png|width=200px|height=200px|align=center|alt=clusters03]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation04.png|width=200px|height=200px|align=center|alt=clusters04]] |
+
+
+[[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/formula.png|width=200px|height=200px|align=center|alt=formula]]

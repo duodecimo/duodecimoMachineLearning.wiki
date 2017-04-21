@@ -53,9 +53,11 @@ Uma imagem de 32x32 pixels na forma RGB, possui 32x32x3 bytes, totalizando 3071 
 Vamos considerar duas imagens diferentes, uma de um conjunto de imagens teste, e outra de um conjunto de imagens de treino.
 ![TE e TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/TeTr.png)
 
-Vamos representar a sequência dos pixels como :
+Vamos representar a sequência dos pixels como, sendo n = 2071 no caso :
 
-
+![Pixels de TE](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPte.png)
+e
+![Pixels de TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPtr.png)
 
 
 

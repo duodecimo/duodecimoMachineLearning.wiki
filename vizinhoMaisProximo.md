@@ -50,10 +50,11 @@ A distância vai ser a soma de todas as diferenças entre os pixels nas mesmas p
 
 Uma imagem de 32x32 pixels na forma RGB, possui 32x32x3 bytes, totalizando 3071 bytes.
 
-Vamos considerar duas imagens diferentes, uma de um conjunto de imagens teste, e outra de um conjunto de imagens de treino.
-![TE e TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/TeTr.png)
+Suponha que temos imagens disponíveis em dois conjuntos de imagens distintos, um de teste (TE) e outro de treino (TR).
 
-Vamos representar a sequência dos pixels como, sendo n = 2071 no caso :
+Vamos considerar duas imagens diferentes, ![TE e TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/TeTr.png)
+
+Vamos representar a sequência dos pixels de cada uma das imagens como (n = 2071 no caso) :
 
 ![Pixels de TE](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPte.png)
 e

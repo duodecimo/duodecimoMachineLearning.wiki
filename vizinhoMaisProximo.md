@@ -62,6 +62,8 @@ Vamos representar a sequência dos pixels de cada uma das imagens como (n = 2071
 e
 ![Pixels de TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPtr.png)
 
+A distância utilizada pelo nn vai ser:![Distancia Te Tr](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SumSeqTeTr.png)
+
 
 
 [[retornar ao inicio| Inicio]]

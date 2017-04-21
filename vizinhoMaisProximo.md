@@ -87,7 +87,9 @@ Agora sim, faz sentido, as imagens com os dois primeros bytes diferentes resulta
 
 A classe [NearestNeighbourgh.java](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/cifar10MachineLearnigCodes/src/ml/NearestNeighbourgh.java) :mouse: está neste repositório git, e utiliza de forma importante a classe [Cifar10Utils.java](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/cifar10MachineLearnigCodes/src/cifar10/Cifar10Utils.java) :mouse:.
 
-Para ver e estudar o código basta clicar nos links acima. Recomenda-se fortemente começar lendo e estudando a classe Cifar10Utils.java, e em seguida a classe NearestNeighbourgh.java. Ambas estão bem comentadas e trazem explicações importantes tanto no aspecto dos dados a serem utilizados, com relação ao algoritmo e também explicações relativas ao código Java.
+Para ver e estudar o código basta clicar nos links acima. Recomenda-se fortemente começar lendo e estudando a classe Cifar10Utils.java, e em seguida a classe NearestNeighbourgh.java. Ambas estão bem comentadas e trazem explicações importantes tanto no aspecto dos dados a serem utilizados, com relação ao algoritmo e também explicações relativas ao código Java. Os comentários estão escritos tanto em **inglês** como em **português**.
+Se deseja ler em **português**, basta ir avançando que ao final do texto em inglês encontra- se uma linha, **Portuguese version:**, a partir da qual o comentário é repetido em **português**.
+
 
 Em seguida, vamos ver como clonar o projeto utilizando o Netbeans IDE para rodar o código.
 

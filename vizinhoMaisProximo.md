@@ -18,5 +18,19 @@ Observe uma imagem: | Ao ser digitalizada, se transforma em uma fila de bytes:
 ---------------------------------------------- | --------------------------------------------------------
 ![2001](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/2001Monkey.png) |  ![bytes](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/filaDeBytes.png)
 
+* Quando uma pessoa vê uma imagem, percebe cores, formas, identifica objetos.
+* Quando um programa de computador _vê_ uma imagem, tem diante de sí uma sequência de números.
+* Creio que podemos afirmar que pessoas e programas de computador vêm imagens de forma diferente.
+
+Mas, o que realmente importa, não é como cada um observa e processa a imagem, mas sim, se é possível que um programa de computador possa obter resultados semelhantes, ao observar e processar uma imagem, dos resultados e obtidos por uma pessoa.
+
+Construimos programas de aprendizagem de máquina considerando que a resposta a esta pergunta teórica é sim.
+Podemos considerar que, se obtivermos resultados semelhantes, a teoria está correta. Provávelmente o próprio Alan Turing concordaria com isso!
+
+Como programas de computadores de aprendizagem de máquina têm sido bem sucedidos, ás vezes com resultados melhores do que as pessoas, em tarefas como classificar images, vamos entender isso como evidência de que, da mesma forma que pessoas percebem cores, formas, e identificam objetos em imagens, algo semelhante ocorre quando um programa de computador _vê_ os números de uma imagem digital.
+
+Comparabilidade é uma propriedade matemática que permite tomar decisões operando valores.
+
+
 
 [[retornar ao inicio| Inicio]]

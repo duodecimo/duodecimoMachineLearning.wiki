@@ -8,7 +8,7 @@
 
 1. [[Como utilizar o conjunto de dados CIFAR-10| cifar10Como]]
 
-1. [[O algoritmo nearest neighbourg (vizinho mais próximo)| nnNeighbourg]]
+1. [[O algoritmo do vizinho mais próximo| vizinhoMaisProximo]]
 
 
 ## Introdução
@@ -23,7 +23,7 @@ Andrew NG parece preferir dizer:
 >sem terem sido **aparentemente** específicmante programados.
 >[[[2]]] (https://pt.coursera.org/learn/machine-learning), [[[3]]](http://www.andrewng.org/)
 
-Aprendizagem de máquina é aplicada em várias atividades, vejamos alguns exemplos.
+Aprendizagem de máquina é aplicada em várias atividades, vejamos alguns exemplos, dentre muitos existentes.
 
 * **Sistemas de recomendação** :+1: . Utilizados por sítes de venda, como a Amazon, para recomendar compras
 baseadas nas escolhas dos usuários comparados mútuamente. Ou em serviços de _stream_, como o Netflix ou o Prime. Observem a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar tambem do filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de um filme é determinada por fatores muito mais profundos. Pode ser a música do filme, o estilo do diretor, os atores, seus desempenhos, o estilo da narrativa. E ainda é preciso classificar usuários como de gosto semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B. Em sintese, são tantos fatores a considerar que fica muito difícl criar uma formula cheia de calculo.

@@ -1,13 +1,13 @@
 [[retornar ao inicio| Inicio]]
 
 
-# O algoritmo do vizinho mais próximo (The nearest neighbourg algorithm)
+# O algoritmo do vizinho mais próximo
 
 
 ## Sobre o algoritmo do vizinho mais próximo
 
 
-Não sendo considerado suficientemente eficiente para realizar classificação de imagem, o algoritmo do vizinho mais próximo pode ter uso prático além do campo de classificação de imagem, e pode ser muito útil para desenvolver o aprendizado e desnvolvimento de algoritmos mais eficientes, como redes neurais convolucionais, já que constrói uma base de código comum que pode e deve ser usada como pedra fundamental, como trapolim para a evolução dos algoritmos. E, principamente, é bastante simples, sendo bom começar com ele.
+O algoritmo do vizinho mais próximo, chamado também de nn (nearest neighbourg, em inglês) vai ser o primeiro a ser apresentado. Vamos construir um programa destinado a classificar imagens. O nn não é considerado suficientemente eficiente para realizar classificação de imagens com suficiente desempenho. Não quer dizer que seja inútil, na verdade, pode ter uso prático em outras atividades. Mas, em se tratando de reconhecer imagens, pode ser muito útil: as operações que ele realiza nos dados das imagens são de  baixa complexidade. Desta forma, o nn permite introduzir código para obter os dados de imagens a partir de arquivos, e código capaz de operar nestas grandes quantidades de dados. É um primeiro passo para aprender a desenvolver algoritmos mais eficientes, como redes neurais convolucionais.
 
 
 [[retornar ao inicio| Inicio]]

@@ -12,6 +12,6 @@ A vantagem de começar por ele é que as operações que ele realiza nos dados d
 
 ## Imagens digitais
 
-Imagens são armazenadas em um computador como um conjunto de pixels. Cada pixel é um ponto da imagem, representando uma cor. Todas as cores são obtidas pela combinação de tres cores primárias : vermelho, verde e azul. Uma cor portanto é codificada através de tres numeros inteiros, que variam de 0 a 255, e que determinam o peso de cada uma das tres cores citadas.
+Imagens são armazenadas em um computador como um conjunto de pixels. Uma das maneiras mais simples de armazenar imagens digitais coloridas utiliza a forma RGB (red, green e blue, do inglês). Cada pixel é um ponto da imagem, representando uma cor. Todas as cores são obtidas variando a intensidade de vermelho, verde e azul. Uma cor portanto é codificada através de tres numeros inteiros, que variam de 0 a 255, e que determinam o peso de cada uma das tres cores citadas.
 
 [[retornar ao inicio| Inicio]]

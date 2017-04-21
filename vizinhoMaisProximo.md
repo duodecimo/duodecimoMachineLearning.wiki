@@ -48,7 +48,7 @@ O que queremos estabelecer aquí é outra coisa. Ao aplicar operações matemát
 Ao comparar duas imagens, o algoritmo nn pretende obter algo chamado de distancia entre elas.
 A distância vai ser a soma de todas as diferenças entre os pixels nas mesmas posições das imagens.
 
-Uma imagem de 32x32 pixels na forma RGB, possui 32x32x3 bytes, totalizando 3071 bytes.
+Uma imagem de 32x32 pixels na forma RGB, possui 32x32x3 bytes, totalizando 3072 bytes.
 
 Suponha que temos imagens disponíveis em dois conjuntos de imagens distintos, um de teste (TE) e outro de treino (TR).
 
@@ -56,14 +56,23 @@ Vamos considerar duas imagens diferentes, retiradas de cada um destes conjuntos,
 
 ![TE e TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/TeTr.png)
 
-Vamos representar a sequência dos pixels de cada uma das imagens como (n = 2071 no caso) :
+Vamos representar a sequência dos bytes de cada uma das imagens como (n = 3072) :
 
-![Pixels de TE](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPte.png)
+![Bytes de TE](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPte.png)
 e
-![Pixels de TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPtr.png)
+![Bytes de TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPtr.png)
 
 A distância utilizada pelo nn vai ser:![Distancia Te Tr](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SumSeqTeTr.png)
 
+Ou seja, vai ser a soma dos valores absolutos das diferenças de cada um dos bytes de TE com cada um dos bytes na posição equivalente de TR.
 
+Vamos conjecturar sobre a base desta operação. Se, ao invés de TE e TR serem imagens diferentes, forem a mesma imagem, os bytes nas mesmas posições relativas vão ter exatamente o mesmo valor, o resultado de cada uma das diferenças entre eles vai ser ,**0**, e portanto a soma dos valores absolutos das diferenças vai ser **0**.
+
+Faz sentido, a distancia entre duas imagens iguais é **0**!
+
+Vamos conjecturar sobre o crescimento indutivo da distância. Imagine que as imagens são práticamente iguais, que apenas o primeiro byte de TE seja diferente do primeiro byte de TR. Digamos, **129** em TE e **118** em TR.
+A diferença dos dois é **129-118=11**. Como as demais difereças vão continuar valendo **0**, a distância entre estas duas imagens vai valer **11**, uma distância pequena, faz sentido para duas imagens práticamente iguais.
+
+Finalmente, vamos conjecturar porque somamos os valores absolutos das diferenças. Imaginemos que as duas imagens diferentes acima tivessem não apenas os bytes na primeira posiçao diferentes, mas os da segunda também. E que os bytes da segunda posição fossem **44** e **55**. A diferença dos dois, não absoluta, seria **44-55=-11** (valor negativo). Ao somar as diferenças não absolutas. teriamos **11 + -11 + 0 + 0 + 0 ... = 0**. A distancia calculada seria **0**, como no caso das imagens iguais. Mas isto não faz sentido, pois as imagens com apenas um byte diferente resultaram em uma distancia de **11**. Porém, se somarmos as diferenças absolutas, no caso das imagens com os dois primeiros bytes diferentes, teríamos uma distancia de **11 + 11 + 0 + 0 + 0 ... = 22**. Agora sim, faz sentido, as imagens com os dois primeros bytes diferentes resultam em uma distância maior que as imagens com o primeiro byte diferente, e as iamgens iguais, resultam na menor distancia, **0**.
 
 [[retornar ao inicio| Inicio]]

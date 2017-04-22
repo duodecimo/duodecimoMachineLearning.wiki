@@ -91,7 +91,7 @@ Para ver e estudar o código basta clicar nos links acima. Recomenda-se fortemen
 Se deseja ler em **português**, basta ir avançando que ao final do texto em inglês encontra- se uma linha, **Portuguese version:**, a partir da qual o comentário é repetido em **português**.
 
 
-Em seguida, vamos ver como clonar o projeto utilizando o Netbeans IDE para rodar o código.
+Em seguida, vamos ver como [clonar o projeto utilizando o NetBeans IDE](https://github.com/duodecimo/duodecimoMachineLearning/wiki/clonarProjetoNetbeansIDE) para rodar o código.
 
 Eis um exemplo de resultado obtido ao rodar o NearestNeighbourgh utilizando 100% dos dados do CIFAR-10:
 ```

@@ -82,6 +82,7 @@ Em uma dimensão só existe o ponto.
 Em duas dimensões passamos a ter o plano.
 Podemos colocar dois pontos sobre um plano de estabelecer suas posições com coordenadas cartesianas.
 Em seguida, podemos definir uma linha reta, novamente com coordenadas cartezianas, de tal forma que ela separe os dois pontos. Algo como: Deste lado está o ponto **A**, e deste outro está o ponto **B**.
+
 Vamos ilustrar um pouco melhor a separação de pontos com uma linha reta.
 Imagine um gráfico cartesiano (em azul), como na Figura 1.
 Imagine a ocorrência de dois grupos de valores, os pontos verdes e os vermelhos.
@@ -95,3 +96,39 @@ Você vê que apenas girar não é suficiente para a melhor seperação. Desloca
 | Figura 1 | Figura 2 | Figura 3 | Figura 4 |
 | :---:    | :---:    | :---:    | :---:    |
 | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|width=200px|height=200px|align=center|alt=clusters01]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation02.png|width=200px|height=200px|alt=clusters02]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation03.png|width=200px|height=200px|align=center|alt=clusters03]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation04.png|width=200px|height=200px|align=center|alt=clusters04]] |
+
+Para posicionar a reta convenientemente separando os pontos de cores diferentes, precisamos em primeiro lugar definir uma equação de uma reta no plano carteziano.
+
+A equação geral da reta: ** ax + by + c = 0**.
+
+Se você escolher originalmente uma reta que fica exatamente sobre um dos eixos cartezianos, para deslocá-la de forma que separe os pontos de cores diferentes, você deseja fazer dois tipos de operação geométrica, rotação e translação. Rotação, com diz o nome, faz a reta rodar mudando de ângulo com relação aos eixos cartezianos **X** e **Y**. Alterar os valores das constantes **a** e **b** na equação geral da reta causa rotação.
+Mas só mudando a rotação, a reta sempre passa sempre pela origem, ou seja, pelos pontos **x=0** e **y=0**.
+Para transladar a reta, alteramos a constante **c**. Se **c** é diferente de zero, a reta não passa pela origem.
+
+Continuemos pensando. Se os objetos estão em dois grupamentos distintos, uma reta pode separá-los.
+A medida em que se misturarem, podemos precisar de uma linha curva. Na verdade, a reta pode ser considerada como um caso especial de uma curva, no sentido que poderíamos definir uma reta com a equação da curva.
+
+Outra possibilidade é traçar retas e curvas para separar tres ou mais tipos de objetos. Vamos usar o termo linhas. Dadas linhas suficientes, podemos separar qualquer quantidade de objetos diferentes num plano.
+
+### três dimensões
+
+Linhas não são suficientes para separar objetos em três dimensões. Para prosseguir com este pensamento, vamos propor utilizar sacos. Só que não podemos pegar os objetos e simplesmente colocar em sacos diferentes, um para cada tipo de objeto. Ao fazer isso, estaríamos mudando a posição dos objetos. O que queremos é mudar a posição dos sacos. Vamos então imaginar um sacomuito especial: tem que ser flexível, de forma que possamos ir esticando e fazendo a boca dele envolver cada objeto do tipo que ele separa, quando a boca do saco passar por todos os objetos, damos um nó fechando-a. Com sacos suficientes, podemos separar qualquer quantidade de objetos em um espaço de três dimensões. Mas, qual o material para este tipo de saco? Afinal, quanto mais tipos de objetos e quâo mais espalhados eles tiverem, mais flexível o sao precisa ser para podermos realizar a tarefa, temos que ir esticando, esticando. Poderia ser latex? Bom, latex é flexível, mas tem limites. Se esticar demais, pode rasgar. Como só estamos imaginando, vamos então imaginar um novo tipo de material: espacex, feito de espaço, de tecido temporal. Esticando nossos sacos de espacex tranquilamente poderíamos separar todos os objetos. Mesmo se forem os planetas e as estrêlas. E as equações? Sim, é possível perfeitamente defimir uma equação com três dimensões para o saco de espacex que permita verificar, dadas as coordenadas espaciais em três dimensões de um objeto, em qual saco ele está. É só umaoperação geométrica. Claro que pode ficar muito complexa, mas pode perfeitamente ser calculado.
+
+### quatro dimensões
+
+Agora que começa a ficar interessante. Nós vemos o mundo em três dimensões, pelo menos aparentemente.
+Para preparar a imaginação, seria bastante útil ler o livro [Flatland: A Romance of Many Dimensions by Edwin Abbott Abbott](http://www.gutenberg.org/ebooks/97). (Estamos informando o link em inglês no [Project Gutenberg](http://www.gutenberg.org/) que é um site onde podemos encontrar livros que cairam no domínio público, sem restrições e sem custo. Os livros são oferecidos em muitos formatos, como texto, html, para leitores como kindle ou epub. Existem às vêzes traduções para outros idiomas. é só verificar).
+
+Em uma ocasião o matemático Riemann, dicípulo de Gauss, um dos maiores matemáticos de todos os tempos, demonstrou em um artigo o cálculo da diagonal do cubo com quatro dimensões, denominado de tesseract.
+
+![tesseract](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/tesseract.png)
+
+Na verdade, podemos com calculos geométricos calcular e verificar em quais sacos de espacex se encontram objetos definidos em quatro dimensões. Apenas o cálculo é bem mais complexo que o cáculo com tres dimensões. Porém, só o que aumenta é o número de operações necessárias, daí a complexidade. As operações em sí são básicamente as mesmas.
+
+### múltiplas dimensões
+
+Finalizando o exercício de imaginação, o cálculo pode ser feito para sacos de espacex em quantas dimensões desejarmos.
+Na verdade, a verdadeira dificuldade com que precisamos lidar para realizar a separação de dados perfeita, em múltiplas dimensões (considere que as informações que podemos obter sôbre, por exemplo, um filme, como gênero, subgêneros, atores, opiniões, crítica, duração, ano em que foi feito, prêmios, etc, cada uma é uma dimensão), a verdadeira dificuldade é a quantidade de operações que temos que realizar.
+
+Os computadores evoluiram e evoluem em sua capacidade de realizar grandes quantidades de cáculos.
+Discutiremos a seguir como a evolução dos computadores impacta a capacidade de maior aprendizagem dos programas de aprendizagem automática.

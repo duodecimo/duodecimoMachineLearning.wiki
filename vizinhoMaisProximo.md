@@ -7,25 +7,26 @@
 ## Sobre o algoritmo do vizinho mais próximo
 
 
-O algoritmo do vizinho mais próximo, chamado também de nn (nearest neighbourg, em inglês) vai ser o primeiro a ser apresentado. Vamos construir um programa destinado a classificar imagens. O nn não apresenta desempenho razoável para realizar classificação de imagens. Não quer dizer que seja inútil, na verdade, pode ter uso prático com bons resultados em outras atividades.
-A vantagem de começar por ele é que as operações que ele realiza nos dados das imagens são de  baixa complexidade. Desta forma, o nn vai nos permitir introduzir código para obter os dados de imagens a partir de arquivos, e código capaz de operar nestas grandes quantidades de dados. É um primeiro passo para aprender a desenvolver algoritmos mais eficientes, como redes neurais convolucionais.
+O algoritmo do vizinho mais próximo, chamado também de **nn** (nearest neighbourg, em inglês) vai ser o primeiro a ser apresentado. Vamos construir um programa destinado a classificar imagens. O **nn** não apresenta desempenho razoável para realizar classificação de imagens. Não quer dizer que seja inútil, na verdade, pode ter uso prático com bons resultados em outras atividades.
+A vantagem de começar por ele é que as operações que ele realiza nos dados das imagens são de  baixa complexidade. Desta forma, o **nn** vai nos permitir introduzir código para obter os dados de imagens a partir de arquivos, e código capaz de operar nestas grandes quantidades de dados. É um primeiro passo para aprender a desenvolver algoritmos mais eficientes, como redes neurais convolucionais.
+E, apesar do desempenho ser fraco, pode ser observado. Ao executar o **nn** utilizando a base CIFAR-10, ele obtém um percentual de acerto em torno de 30%. Se os acertos fossem obra do acaso, como existem 10 categorias de imagens na base de dados, ficaria em torno de 10%.
 
 ## Imagens digitais
 
-Imagens são armazenadas em um computador como um conjunto de pixels. Uma das maneiras mais simples de armazenar imagens digitais coloridas utiliza a forma RGB (red, green e blue, do inglês). Cada pixel é um ponto da imagem, representando uma cor. Todas as cores são obtidas variando a intensidade de vermelho, verde e azul. Uma cor portanto é codificada através de tres numeros inteiros, que variam de 0 a 255, e que determinam o peso de cada uma das tres cores citadas.
+Imagens são armazenadas em um computador como um conjunto de pixels. Uma das maneiras mais simples de armazenar imagens digitais coloridas utiliza a forma RGB (vermelho, verde e azul, ou red, green e blue, do inglês). Cada pixel é um ponto da imagem, representando uma cor. Todas as cores são obtidas variando a intensidade de vermelho, verde e azul. Uma cor portanto é codificada através de três números inteiros, que variam de 0 a 255, e que determinam o peso de cada uma das três cores citadas.
 
 Observe uma imagem: | Ao ser digitalizada, se transforma em uma fila de bytes:
 ---------------------------------------------- | --------------------------------------------------------
 ![2001](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/2001Monkey.png) |  ![bytes](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/filaDeBytes.png)
 
 * Quando uma pessoa vê uma imagem, percebe cores, formas, identifica objetos.
-* Quando um programa de computador _vê_ uma imagem, tem diante de sí uma sequência de números.
+* Quando um programa de computador _vê_ uma imagem, tem diante de si uma sequência de números.
 * Creio que podemos afirmar que pessoas e programas de computador vêm imagens de forma diferente.
 
 Mas, o que realmente importa, não é como cada um observa e processa a imagem, mas sim, se é possível que um programa de computador possa obter resultados semelhantes, ao observar e processar uma imagem, dos resultados e obtidos por uma pessoa.
 
-Construimos programas de aprendizagem de máquina considerando que a resposta a esta pergunta teórica é sim.
-Podemos considerar que, se obtivermos resultados semelhantes, a teoria está correta. Provávelmente o próprio Alan Turing concordaria com isso!
+Construímos programas de aprendizagem de máquina considerando que a resposta a esta pergunta teórica é sim.
+Podemos considerar que, se obtivermos resultados semelhantes, a teoria está correta. Provavelmente o próprio [[Alan Turing | https://pt.wikipedia.org/wiki/Alan_Turing]]  concordaria com isso!
 
 Como programas de computadores de aprendizagem de máquina têm sido bem sucedidos, ás vezes com resultados melhores do que as pessoas, em tarefas como classificar images, vamos entender isso como evidência de que, da mesma forma que pessoas percebem cores, formas, e identificam objetos em imagens, algo semelhante ocorre quando um programa de computador _vê_ os números de uma imagem digital.
 
@@ -39,16 +40,16 @@ Mencionamos acima que se utilizam mais de uma maneira de codificar as cores das 
 
 Uma ordem natural seria armazenar os pixels da esquerda para direita, de cima para baixo. Mas outras são utilizadas.
 
-As imagens da base de dados Cifar-10 que vamos utilizar aquí em nosso exemplo armazenam os pixels em uma ordem um pouco diferente. Isso precisa ser considerado se vamos construir um algoritmo para reproduzir a imagem na tela de um computador. E vai ser, quando formos cuidar disto.
+As imagens da base de dados Cifar-10 que vamos utilizar aqui em nosso exemplo armazenam os pixeis em uma ordem um pouco diferente. Isso precisa ser considerado se vamos construir um algoritmo para reproduzir a imagem na tela de um computador. E vai ser, quando formos cuidar disto.
 
-O que queremos estabelecer aquí é outra coisa. Ao aplicar operações matemáticas em dados de duas ou mais imagens diferenças não é nescessário que os dados estejam na ordem natural, apenas é nescessários que estejam em ordens semelhantes. Comutatividade (a+b = b+a), associatividade (a+(b+c) = ((a+b)+c), e outras propridades são úteis para explicar estas manobras com exatidão, mas explicá-las foge ao escopo da obra aquí.
+O que queremos estabelecer aqui é outra coisa. Ao aplicar operações matemáticas em dados de duas ou mais imagens diferenças não é necessário que os dados estejam na ordem natural, apenas é necessário que estejam em ordens semelhantes. Comutatividade (a+b = b+a), associatividade (a+(b+c) = ((a+b)+c), e outras propriedades são úteis para explicar estas manobras com exatidão, mas explicá-las foge ao escopo da obra aqui.
 
 ## A proposta do algoritmo nn
 
-Ao comparar duas imagens, o algoritmo nn pretende obter algo chamado de distancia entre elas.
-A distância vai ser a soma de todas as diferenças entre os pixels nas mesmas posições das imagens.
+Ao comparar duas imagens, o algoritmo **nn** pretende obter algo chamado de distancia entre elas.
+A distância vai ser a soma de todas as diferenças entre os pixeis nas mesmas posições das imagens.
 
-Uma imagem de 32x32 pixels na forma RGB, possui 32x32x3 bytes, totalizando 3072 bytes.
+Uma imagem de 32x32 pixeis na forma RGB, possui 32x32x3 bytes, totalizando 3072 bytes.
 
 Suponha que temos imagens disponíveis em dois conjuntos de imagens distintos, um de teste (**CTE**) e outro de treino (**CTR**).
 
@@ -62,7 +63,7 @@ Vamos representar a sequência dos bytes de cada uma das imagens como (n = 3072)
 e
 ![Bytes de TR](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SeqPtr.png)
 
-A distância utilizada pelo nn vai ser:![Distancia Te Tr](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SumSeqTeTr.png)
+A distância utilizada pelo **nn** vai ser:![Distancia Te Tr](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/SumSeqTeTr.png)
 
 Ou seja, vai ser a soma dos valores absolutos das diferenças de cada um dos bytes de **TE** com cada um dos bytes na posição equivalente de **TR**.
 
@@ -70,18 +71,18 @@ Vamos conjecturar sobre a base desta operação. Se, ao invés de **TE** e **TR*
 
 Faz sentido, a distancia entre duas imagens iguais é **0**! :bulb:
 
-Vamos conjecturar sobre o crescimento indutivo da distância. Imagine que as imagens são práticamente iguais, que apenas o primeiro byte de TE seja diferente do primeiro byte de TR. Digamos, **129** em TE e **118** em TR.
-A diferença dos dois é **129-118=11**. Como as demais difereças vão continuar valendo **0**, a distância entre estas duas imagens vai valer **11**, uma distância pequena.
+Vamos conjecturar sobre o crescimento indutivo da distância. Imagine que as imagens são praticamente iguais, que apenas o primeiro byte de TE seja diferente do primeiro byte de TR. Digamos, **129** em TE e **118** em TR.
+A diferença dos dois é **129-118=11**. Como as demais diferenças vão continuar valendo **0**, a distância entre estas duas imagens vai valer **11**, uma distância pequena.
 
-Faz sentido para duas imagens práticamente iguais! :bulb:
+Faz sentido para duas imagens praticamente iguais! :bulb:
 
-Finalmente, vamos conjecturar porque somamos os valores absolutos das diferenças. Imaginemos que as duas imagens diferentes acima tivessem não apenas os bytes na primeira posiçao diferentes, mas os da segunda também. E que os bytes da segunda posição fossem **44** e **55**. A diferença dos dois, não absoluta, seria **44-55=-11** (valor negativo). Ao somar as diferenças não absolutas. teriamos **11 + -11 + 0 + 0 + 0 ... = 0**. A distancia calculada seria **0**, como no caso das imagens iguais.
+Finalmente, vamos conjecturar porque somamos os valores absolutos das diferenças. Imaginemos que as duas imagens diferentes acima tivessem não apenas os bytes na primeira posição diferentes, mas os da segunda também. E que os bytes da segunda posição fossem **44** e **55**. A diferença dos dois, não absoluta, seria **44-55=-11** (valor negativo). Ao somar as diferenças não absolutas. teríamos **11 + -11 + 0 + 0 + 0 ... = 0**. A distancia calculada seria **0**, como no caso das imagens iguais.
 
-Mas isto não faz sentido, pois as imagens com apenas um byte diferente resultaram em uma distancia de **11**, estas com diferença maior resultaram em **0**, como se fôssem iguais? :astonished:
+Mas isto não faz sentido, pois as imagens com apenas um byte diferente resultaram em uma distancia de **11**, estas com diferença maior resultaram em **0**, como se fossem iguais? :astonished:
 
 Porém, se somarmos as diferenças absolutas, no caso das imagens com os dois primeiros bytes diferentes, teríamos uma distancia de **11 + 11 + 0 + 0 + 0 ... = 22**.
 
-Agora sim, faz sentido, as imagens com os dois primeros bytes diferentes resultam em uma distância maior que as imagens com o primeiro byte diferente, e as imagens iguais, resultam na menor distancia, **0**. :v:
+Agora sim, faz sentido, as imagens com os dois primeiros bytes diferentes resultam em uma distância maior que as imagens com o primeiro byte diferente, e as imagens iguais, resultam na menor distancia, **0**. :v:
 
 ## Hora de estudar código Java e testar
 

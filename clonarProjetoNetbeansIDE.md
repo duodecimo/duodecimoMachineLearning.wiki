@@ -3,24 +3,28 @@
 # Clonar o projeto no NetBeans IDE
 
 
-![clonar](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2001-02-25.png)
+![passo 1](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb01.png)
 
-![especificaURLgit](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/clonarProjetoNetbeansIDE01.png)
+![passo 2](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb02.png)
 
-![especifica02](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2000-56-01.png)
+![passo 3](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb03.png)
 
-![especifica03](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2000-56-47.png)
+![passo 4](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb04.png)
 
-![especifica04](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2000-57-22.png)
+![passo 5](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb05.png)
 
-![especifica05](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2000-57-43.png)
+![passo 6](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb06.png)
 
-![especifica06](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2000-59-41.png)
+![passo 7](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb07.png)
 
-![especifica07](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2001-00-37.png)
+![passo 8](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb08.png)
 
-![especifica08](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2001-02-25.png)
+![passo 9](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb09.png)
 
-![especifica09](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/netbeans/Captura%20de%20tela%20de%202017-04-22%2001-06-55.png)
+![passo 10](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb10.png)
+
+![passo 11](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb11.png)
+
+![passo 12](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb12.png)
 
 [[retornar ao inicio| Inicio]]

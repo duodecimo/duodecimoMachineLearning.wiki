@@ -26,7 +26,7 @@ Recomenda-se a leitura do documento [[Usando Suporte Git no NetBeans IDE | https
 ![passo 10](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb10.png)
 | 10. Observe na Janela de Saída a execução, no final o tempo e resultado aparecem. Pode demorar mais de 60 minutos se a execução for com todas as imagens. :eyes: |
 ![passo 11](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb11.png)
-| 11. Durante a execução, uma janela é aberta para mostrar algumas imagens. Claro que não adianta tentar mostrar todas, então, apenas alguns pares de imagens são mostrados. Para melhor observação, são alternados pares onde o algoritmo erra a classificação :-1: : com pares em que ele acerta :v: |
+| 11. Durante a execução, uma janela é aberta para mostrar algumas imagens. Claro que não adianta tentar mostrar todas, então, apenas alguns pares de imagens são mostrados. Para melhor observação, são alternados pares onde o algoritmo erra a classificação :-1: com pares em que ele acerta :v: |
 ![passo 12](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb12.png)
 
 [[retornar ao inicio| Inicio]]

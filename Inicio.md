@@ -68,6 +68,21 @@ Cientistas da computação vê tentando várias abordagens para realizar reconhe
 
 ## Separar para classificar
 
+Para classificar, reconhecer objetos, precisamos ser capazes de compará-los, e isto equivale a separá-los.
+Pegue por exemplo duas cidades. Você separa o que pertence a uma cidade do que pertence a outra desenhando um mapa das cidades onde existe uma linha fronteiriça entre elas.
+Que sejam Vassouras e Barra do Piraí.
+Desta forma, as pessoas que moram de um lado da fronteira pertencem a Vassouras e quem mora do outro pertencem a Barra do Piraí.
+O problema é que, mesmo em duas dimensões, desenhar fronteira pode ser complicado. Difícilmente vai ser uma linha reta. Mais provávelmente vai ser uma linha bastante irregular, segunid preferencialmente detalhes de fenômenos geográficos, como rios, montanhas. E ainda, fenômenos demográficos, como casas, ruas, estradas e propriedades rurais.
+Mas vamos começar da forma mais simples possível.
+
+### uma dimensão.
+Em uma dimensão só existe o ponto.
+
+### duas dimensões.
+Em duas dimensões passamos a ter o plano.
+Podemos colocar dois pontos sobre um plano de estabelecer suas posições com coordenadas cartesianas.
+Em seguida, podemos definir uma linha reta, novamente com coordenadas cartezianas, de tal forma que ela separe os dois pontos. Algo como: Deste lado está o ponto **A**, e deste outro está o ponto **B**.
+Vamos ilustrar um pouco melhor a separação de pontos com uma linha reta.
 Imagine um gráfico cartesiano (em azul), como na Figura 1.
 Imagine a ocorrência de dois grupos de valores, os pontos verdes e os vermelhos.
 

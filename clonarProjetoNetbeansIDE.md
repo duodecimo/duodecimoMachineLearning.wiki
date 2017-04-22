@@ -8,7 +8,7 @@
 | 1. Abra o projeto no seu navegador e copie a URL de clonagem HTTPS para a área de trasnferência, é só clicar com o mouse no ícone :mouse: |
 ![passo 2](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb02.png)
 | 2. No menu principal do NetBeans IDE , selecione: Equipe > Git > Clonar. **ATENÇÃO: É preciso ter instalado o git no seu sistema e verificar se o NetBeans o localizou.**. Baixe e instale o [GIT](https://git-scm.com/downloads)] se fôr nescessário. :world_map: |
-(https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb03.png)
+!(https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb03.png)
 | 3. Cole a URL na caixa URL do Repositório. Selecione mais abaixo o destino do projeto na caixa Clonar para. clique no botão Próximo :mouse: |
 ![passo 4](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/nb04.png)
 | 4. Aceite a seleção de ramificação remota master. clique no botão Próximo :mouse: |

@@ -10,6 +10,8 @@
 
 1. [[O algoritmo do vizinho mais próximo| vizinhoMaisProximo]]
 
+1.[[Clonar o projeto no NetBeans IDE| https://github.com/duodecimo/duodecimoMachineLearning/wiki/clonarProjetoNetbeansIDE]]
+
 
 ## Introdução
 

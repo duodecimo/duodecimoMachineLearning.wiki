@@ -25,6 +25,35 @@ Andrew NG parece preferir dizer:
 >sem terem sido **aparentemente** especificamente programados.
 >[[[2]]] (https://pt.coursera.org/learn/machine-learning), [[[3]]](http://www.andrewng.org/)
 
+Vamos tentar desenvolver um pouco a idéia por traz da aprendizagem de máquina, que faz parte da área chamada de inteligência 
+artificial (AI, do inglês, IA).
+
+O estado de um objeto em um dado momento é definido por seus dados.
+Existem vários tipos de dados, como, numéricos, palavras, outros objetos, símbolos.
+Nos interessam aquí os dados simbólicos. Na verdade, podemos definir codigos para traduzir simbolos em outros simbolos.
+computadores utilizam apenas alfabeto binário.
+
+Nós realizamos tranformações em objetos através da aplicação de funções. Funções mapeiam simbolos em outros simbolos.
+Uma fórmula é uma função. Tomemos por exemplo o famoso teorema de Pitágoras, que relaciona os lados de um triângulo
+retângulo qualquer. Ao arbritar dois lados, podemos aplicar a fórmula obtendo o terceiro. Neste momento teremos definido
+um triângulo retângulo em um modelo simbólico. Obtivemos um objeto a partir da aplicação da fórmula em alguns dados.
+Esta é uma ação típica que somos capazes de realizar por ter aprendido a fórmula.
+
+Coloque-se agora um pouco no lugar de Pitágoras antes de haver desnvolvido seu teorema. Ele possuia dados, valores de
+triângulos retangulos. Mas não havia a função que relacionava estes dados. Sua tarefa, foi portanto, obter a função a
+partir dos dados. Uma fórmula é composta de uma ou mais operações, que tranformam os dados.
+
+Podemos dizer que a ação de um programa de aprendizagem automática é desenvolver novas fórmulas, a partir de dados.
+Uma abordagem pode ser a de criar uma função que opera em todos os dados disponíveis de vários objetos. Se eles forem 
+triângulos retangulos, que seja criada uma função que opera em todos os catetos. Estas operaçoes podem ser inicialmente
+quaisquer operações, desconhecemos as operações verdadeiras.
+
+Num passo seguinte, aplicamos nosa fórmula a dados de catetos. Muito provávelmente esta fórmula criada ao acaso vai errar.
+Neste momento verificamos o quão errado a fórmula está, comparado o valor da hipotenusa calculada com o valor da hipotenusa
+verdadeira. Desta diferença obtemos o valor de erro.
+este valor pode ser usado para realizar um refinamento na formula, e aí, repetimos o processo, tentando obter um erro cada
+vez menor, até que teremos uma fórmula exata. Será que Pitágoras poderia ter sido um programa de computador?
+
 Aprendizagem de máquina é aplicada em várias atividades, vejamos alguns exemplos, dentre muitos existentes.
 
 * **Sistemas de recomendação** :+1: . Utilizados por sites de venda, como a Amazon, para recomendar compras

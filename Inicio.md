@@ -1,4 +1,4 @@
-# Aprendizagem de Máquina
+﻿# Aprendizagem de Máquina
 
 ***
 
@@ -29,18 +29,18 @@ Andrew NG parece preferir dizer:
 
 O entendimento sobre aprendizagem de máquina que desejamos construir aqui é um que seja
 capaz de nos ajudar a planejar e executar programas de computador que realizem a tarefa
-de aprender a partir de dados disponãveis.
+de aprender a partir de dados disponíveis.
 
 Vamos tentar desenvolver um pouco a ideia por trás da aprendizagem de máquina, que faz
 parte da área chamada de inteligência artificial (AI, do inglês, IA).
 
 O estado de um objeto em um dado momento é definido por seus dados.
-Existem vários tipos de dados, como, numéricos, palavras, outros objetos, sãmbolos.
+Existem vários tipos de dados, como, numéricos, palavras, outros objetos, símbolos.
 Nos interessam aqui os dados simbólicos. Na verdade, podemos definir códigos para traduzir
-sãmbolos em outros sãmbolos. Computadores utilizam apenas alfabeto binário.
+símbolos em outros símbolos. Computadores utilizam apenas alfabeto binário.
 
 Nós realizamos transformações em objetos através da aplicação de funções. Funções mapeiam
-sãmbolos em outros sãmbolos. Uma fórmula é uma função. Tomemos por exemplo o famoso teorema
+símbolos em outros símbolos. Uma fórmula é uma função. Tomemos por exemplo o famoso teorema
 de Pitágoras, que relaciona os lados de um triângulo retângulo qualquer.
 Ao arbitrar dois lados, podemos aplicar a fórmula obtendo o terceiro. Neste momento
 teremos definido um triângulo retângulo em um modelo simbólico. Obtivemos um objeto a partir
@@ -48,13 +48,13 @@ da aplicação da fórmula em alguns dados. Esta é uma ação tãpica que somos
 por ter aprendido a fórmula.
 
 Coloque-se agora um pouco no lugar de Pitágoras antes de haver desenvolvido seu teorema.
-Ele possuãa dados, valores de triângulos retângulos. Mas não havia ainda desenvolvido a
+Ele possuía dados, valores de triângulos retângulos. Mas não havia ainda desenvolvido a
 função que relacionava estes dados. Sua tarefa, foi portanto, obter a função a
-partir dos dados. Uma fórmula é composta de uma sequência de operações, que tranformam os dados.
+partir dos dados. Uma fórmula é composta de uma sequência de operações, que transformam os dados.
 
 Podemos dizer que a ação de um programa de aprendizagem automática é desenvolver novas fórmulas
 a partir de dados. Uma abordagem pode ser a de criar uma função que opera de alguma forma em
-todos os dados disponãveis, de vários objetos de uma mesma classe. Se eles forem triângulos
+todos os dados disponíveis, de vários objetos de uma mesma classe. Se eles forem triângulos
 retângulos, neste caso, criemos uma função que opera em todos os catetos, por exemplo. Estas
 operações podem ser inicialmente arbitrarias. Afinal, desconhecemos as operações verdadeiras.
 
@@ -71,20 +71,20 @@ Aprendizagem de máquina pode ser aplicada em várias atividades, vejamos alguns
 
 * **Sistemas de recomendação** :+1: . Utilizados por sites de venda, como a Amazon, para recomendar compras
 baseadas nas escolhas dos usuários comparados mutuamente. Ou em serviços de _stream_, como o Netflix ou o Prime.
-Observem a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuario deverá gostar
+Observem a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar
 também do filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de
 um filme é determinada por fatores muito mais profundos. Pode ser inicialmente devida à música do filme, o estilo
 do diretor, os atores, seus desempenhos, o estilo da narrativa. E ainda é preciso agrupar usuários como de
 gostos semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B.
-Em sãntese, são muitos fatores a considerar.
+Em síntese, são muitos fatores a considerar.
 
-* **Carros semi e auto dirigãveis** :car:. Empresas como o Google, Tesla, Uber, para mencionar algumas, já
-estão testando, na prática em em tempo real,  carros semi ou auto dirigãveis, em algumas cidades.
+* **Carros semi e auto dirigíveis** :car:. Empresas como o Google, Tesla, Uber, para mencionar algumas, já
+estão testando, na prática em em tempo real,  carros semi ou auto dirigíveis, em algumas cidades.
 Dirigir é uma atividade complexa, que precisa levar em consideração um grande número de fatores.
 Um programa de computador que deseja _aprender_ a dirigir, de maneira semelhante a como uma pessoa aprende,
 deve ser capaz de levar em consideração a observação visual da estrada, deve prever as ações de outros motoristas,
 deve observar a sinalização, deve considerar informações sonoras. A lista de fatores que influenciam cada ação
-de acelerar, reduzir, parar, controlar o volante, etc, é extensa. Imagine se tivésemos que ensinar uma pessoa a
+de acelerar, reduzir, parar, controlar o volante, etc, é extensa. Imagine se tivéssemos que ensinar uma pessoa a
 dirigir, e que esta pessoa nunca andou de carro, nem mesmo sabe o que é um carro. E se tivéssemos que ensinar 
 dentro de uma sala, sem prática real, sem imagens, apenas ensinando a teoria, descrevendo o que pode acontecer,
 o que deve ser feito diante de cada evento ... Seria uma tarefa beirando a impossibilidade.
@@ -94,7 +94,7 @@ Depois, começam a praticar, em geral em um algum local especialmente seguro, um
 Cometem erros, e aprendem com estes erros. O equivalente disto para um programa de computador poderia ser aprender
 observando filmes de alguém dirigindo, e depois simular o ato de dirigir começando dentro de um ambiente virtual,
 até conseguir igualar, e até mesmo ter desempenho melhor do que os motoristas observados.
-Isto seria um programa aprendendo algo sem ter sido especificamente, exatamente instruãdo sobre o que fazer.
+Isto seria um programa aprendendo algo sem ter sido especificamente, exatamente instruído sobre o que fazer.
 
 * **Diagnóstico de enfermidades, como o câncer** :hospital:. Muitas doenças graves, se diagnosticadas a tempo,
 podem ser tratadas com mais eficiência, evitando danos mais graves e óbitos precoces. Recentemente uma série
@@ -102,7 +102,7 @@ de televisão chamada **House** fez bastante sucesso. Mostrava as atividades de 
 diagnóstico de um grande hospital. O foco da série era a grande dificuldade de diagnosticar certas patologias.
 Isso exige grande capacidade do especialista. Por mais que estude, pelas limitações humanas, um médico não consegue
 aprender tudo que seria bom saber. Um programa de computador capaz de aprender, na presença de dados históricos,
-pode atingir nãveis de conhecimentos sem precedentes. Programas de aprendizagem automática têm frequentemente
+pode atingir níveis de conhecimentos sem precedentes. Programas de aprendizagem automática têm frequentemente
 ultrapassado a eficiência de pessoas em várias situações e abordagens.
 
 * **Detecção de atividades fraudulentas na Internet** :smiling_imp:. Sites de serviços, como bancos, sites de venda,
@@ -113,7 +113,7 @@ jogos, como xadrez e go. São utilizados com grande sucesso em jogos desenvolvid
 informação deve ser obtida através de imagens e dados do ambiente virtual.
 Jogos exigem uma forma de aprendizagem especial, diferente de, por exemplo, aprender a classificar objetos
 a partir de suas imagens, e aonde só existe uma classificação correta, as demais estariam erradas.
-Em um jogo existe o cenário e um conjunto de ações disponãveis, executáveis através de dispositivos como
+Em um jogo existe o cenário e um conjunto de ações disponíveis, executáveis através de dispositivos como
 o mouse ou teclado. O jogador, seja pessoa ou máquina, tem um objetivo: ganhar o jogo!
 O problema é que quase nunca existe apenas uma ação correta. O jogador pode ir em frente, virar a esquerda,
 virar a direita ... e isso nã faz diferença imediata. Só após executar um numero nem sempre pequeno de ações,
@@ -122,15 +122,15 @@ e avaliar o resultado de longas tomadas de decisão.
 
 ## Aprendizagem pela obervação
 
-Podemos dizer que a aprendizagem de máquina se situa na fronteira da computação e da estatãstica.
-A estatãstica é um ramo da matemática especializada em coletar, observar, classificar e determinar ações através
+Podemos dizer que a aprendizagem de máquina se situa na fronteira da computação e da estatística.
+A estatística é um ramo da matemática especializada em coletar, observar, classificar e determinar ações através
 da análise de dados. Utiliza bastante os conhecimentos de probabilidade para isso.
 
 Aprender por observação demanda quantidades muito grandes de dados históricos, que possam _mostrar_ claramente
 o que deve ser feito, com exemplos tanto de sucessos, como de fracassos.
 
 Uma observação aqui, com relação a graduação de engenharia da computação, é que naturalmente são cursos que estudam
-computação e estatãstica, e se dedicam bastante ao estudo da matemática.
+computação e estatística, e se dedicam bastante ao estudo da matemática.
 
 ## Classificando objetos
 
@@ -141,14 +141,14 @@ quando os vê. A criança aprendeu o nome dos objetos e é capaz de classificá-
 Alguns aspectos do processo de aprendizagem podem ser destacados:
 
 * **Mostrar e rotular**. Alguém apenas precisa mostrar e rotular (informar o nome) do objeto.
-* **Sem destaque para as caracterãsticas**.  Não é necessário ensinar quais as caracterãsticas do objeto que devem ser
+* **Sem destaque para as caracterãsticas**.  Não é necessário ensinar quais as características do objeto que devem ser
 utilizadas na classificação. E mesmo assim funciona. Não se tenta explicar a uma criança pequena o que é um carro,
-como ele funciona, o que é o motor, combustãvel, dizer que tem rodas, como funcionam as rodas ... ela ainda não está
+como ele funciona, o que é o motor, combustível, dizer que tem rodas, como funcionam as rodas ... ela ainda não está
 preparada para adquirir estes conceitos. Espera-se que ela aprenda apenas vendo e ouvindo o nome.
 * **Aprendizagem capaz de ser generalizada**. A criança consegue, após o devido tempo, classificar com relativo sucesso
 objetos diferentes de uma mesma classe. Não é necessário ensinar separadamente cada carro, como o carro da famãlia dela,
 o do vizinho, o de cada pessoa. Ela vai generalizando, sendo capaz de saber que é um carro, sem ter sido especificamente
-instruãda a fazer isso, várias marcas e modelos de carro, com tamanho, forma e cores diferentes. Mesmo havendo
+instruída a fazer isso, várias marcas e modelos de carro, com tamanho, forma e cores diferentes. Mesmo havendo
 diferenças, ela reconhece e classifica os objetos como carros, identifica como au-au cachorros diferentes,
 de raça, de aparência diferentes.
 
@@ -159,8 +159,8 @@ aplicadas a dados numéricos. Por exemplo, - "some isto e armazene ali", - "comp
 baseado no resultado", - "repita estas operações até que ...", e assim por diante. Não é uma tarefa difãcil ensinar
 uma criança a reconhecer um carro, é só apontar e dar o nome. Mas talvez não seja tão fácil ensinar um computador
 a fazer o mesmo através de instruções especãficas de computador. Estes aspectos serão aprofundados e discutidos
-na evolução deste texto. Mas por ora, podemos considerar a dificuldade que terãamos de expressar as propriedades
-(ou caracterãsticas) dos componentes de um carro que permitissem seu correto reconhecimento e classificação:
+na evolução deste texto. Mas por ora, podemos considerar a dificuldade que teríamos de expressar as propriedades
+(ou características) dos componentes de um carro que permitissem seu correto reconhecimento e classificação:
 Tem que ter esta cor, tem que ter esta forma, etc, e ao dizermos isto para alguém que nunca viu um carro,
 a pessoa chega a conclusão que um carro é na verdade um besouro!
 Se apenas pensarmos sobre isso veremos que não é uma tarefa fácil.
@@ -176,12 +176,12 @@ aconteceu para chegarmos a esta conclusão. E tudo isto é tão rápido, que log
 pensando em outra coisa. Podemos resumir isso como: Sabemos fazer, mas não sabemos como fazemos!
 
 Cientistas da computação utilizam várias abordagens para realizar reconhecimento de objetos, no campo mais geral
-da inteligência artificial. Houve algum sucesso na utilização de segmentação de um objeto em suas caracterãsticas
+da inteligência artificial. Houve algum sucesso na utilização de segmentação de um objeto em suas características
 (propriedades), mas com pouco efeito generalizado. Aã é que o aprendizado automático tem recebido esforços
 de desenvolvimento, e tem apresentado alguns resultados promissores. Vamos aprender que um algoritmo de reconhecimento
-realiza seu trabalho selecionando algumas caracterãsticas. A partir delas, criam novas caracterãsticas, como uma
-nova geração, evoluãda, com novos indivãduos que herdam das caracteŕisticas da geração anterior.
-Neste momento, não temos mais ideia exata de quais são as caracterãsticas selecionadas.
+realiza seu trabalho selecionando algumas caracterãsticas. A partir delas, criam novas características, como uma
+nova geração, evoluída, com novos indivíduos, mais fortes, que herdam das características da geração anterior.
+Neste momento, não temos mais ideia exata de quais são as características selecionadas.
 Provavelmente, um grande número, e também, uma grande combinação delas.
 Não necessariamente algo evidente como rodas, cantos e para-brisas.
 
@@ -190,12 +190,12 @@ Não necessariamente algo evidente como rodas, cantos e para-brisas.
 Para classificar, reconhecer objetos, precisamos ser capazes de compará-los, e isto equivale a separá-los.
 Pegue por exemplo duas cidades. Você separa o que pertence a uma cidade do que pertence a outra desenhando um
 mapa das cidades onde existe uma linha fronteiriça entre elas.
-Que sejam Vassouras e Barra do Piraã.
+Que sejam Vassouras e Barra do Piraí.
 Desta forma, as pessoas que moram de um lado da fronteira pertencem a Vassouras e as que moram do outro
-pertencem a Barra do Piraã. O problema é que, mesmo em duas dimensões, desenhar fronteira pode ser complicado.
+pertencem a Barra do Piraí. O problema é que, mesmo em duas dimensões, desenhar fronteira pode ser complicado.
 Dificilmente vai ser uma linha reta. Mais provavelmente vai ser uma linha bastante irregular, seguindo preferencialmente
 detalhes de fenômenos geográficos, como rios, montanhas. E ainda, fenômenos artificias, como casas,
-ruas, estradas e propriedades rurais. Mas vamos começar a pensar sobre separação da forma mais simples possãvel.
+ruas, estradas e propriedades rurais. Mas vamos começar a pensar sobre separação da forma mais simples possível.
 
 ### uma dimensão.
 
@@ -225,14 +225,14 @@ Deslocar a linha separadora permite melhor resultado, como mostra a Figura 4.
 
 Para posicionar a reta convenientemente separando os pontos de cores diferentes, precisamos em primeiro lugar definir uma equação de uma reta no plano cartesiano.
 
-A equação geral da reta: ** ax + by + c = 0**.
+A equação geral da reta: **ax + by + c = 0**.
 
 Se você escolher originalmente uma reta que fica exatamente sobre um dos eixos cartesianos, para deslocá-la de forma que separe os pontos de cores diferentes, você deseja fazer dois tipos de operação geométrica, rotação e translação. Rotação, com diz o nome, faz a reta rodar mudando de ângulo com relação aos eixos cartesianos **X** e **Y**. Alterar os valores das constantes **a** e **b** na equação geral da reta causa rotação.
 Mas só mudando a rotação, a reta sempre passa sempre pela origem, ou seja, pelos pontos **x=0** e **y=0**.
 Para transladar a reta, alteramos a constante **c**. Se **c** é diferente de zero, a reta não passa pela origem.
 
 Continuemos pensando. Se os objetos estão em dois grupamentos distintos, uma reta pode separá-los.
-A medida em que se misturarem, podemos precisar de uma linha curva. Na verdade, a reta pode ser considerada como um caso especial de uma curva, no sentido que poderãamos definir uma reta com a equação da curva.
+A medida em que se misturarem, podemos precisar de uma linha curva. Na verdade, a reta pode ser considerada como um caso especial de uma curva, no sentido que poderíamos definir uma reta com a equação da curva.
 
 Outra possibilidade é traçar retas e curvas para separar três ou mais tipos de objetos. Vamos usar o termo linhas. Dadas linhas suficientes, podemos separar qualquer quantidade de objetos diferentes num plano.
 

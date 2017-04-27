@@ -7,5 +7,5 @@ clean:
 	rm -f $(patsubst %.md,%.html,$(wildcard *.md))
 	rm -f *.bak *~
 
-%.html: %.md
+%.html: ../%.md
 	$(MARKDOWN) $< --output $@

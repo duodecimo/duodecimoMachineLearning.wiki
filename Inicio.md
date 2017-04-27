@@ -44,7 +44,7 @@ símbolos em outros símbolos. Uma fórmula é uma função. Tomemos por exemplo
 de Pitágoras, que relaciona os lados de um triângulo retângulo qualquer.
 Ao arbitrar dois lados, podemos aplicar a fórmula obtendo o terceiro. Neste momento
 teremos definido um triângulo retângulo em um modelo simbólico. Obtivemos um objeto a partir
-da aplicação da fórmula em alguns dados. Esta é uma ação tãpica que somos capazes de realizar
+da aplicação da fórmula em alguns dados. Esta é uma ação típica que somos capazes de realizar
 por ter aprendido a fórmula.
 
 Coloque-se agora um pouco no lugar de Pitágoras antes de haver desenvolvido seu teorema.
@@ -63,7 +63,8 @@ criada ao acaso vai errar ao tentar relacioná-los com suas hipotenusas. Verific
 errado a fórmula está, comparado o valor da hipotenusa calculada com o valor da hipotenusa
 verdadeira. Desta diferença obtemos o valor de erro. Este valor pode ser usado para realizar um
 refinamento na fórmula. Repetimos o processo, tentando obter um erro cada vez menor. Eventualmente
-vamos obter uma fórmula exata. Será que Pitágoras poderia ter sido um programa de computador?
+vamos obter uma fórmula exata.
+Será que Pitágoras poderia ter sido um programa de computador? :flushed:
 
 ### Aplicações
 

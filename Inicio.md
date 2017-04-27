@@ -12,6 +12,8 @@
 
 1. [[Clonar o projeto no NetBeans IDE| https://github.com/duodecimo/duodecimoMachineLearning/wiki/clonarProjetoNetbeansIDE]]
 
+------------
+![IA aprendendo](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/assets/images/aiLearning.png)
 
 ## Introdução
 

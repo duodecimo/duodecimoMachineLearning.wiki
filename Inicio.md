@@ -34,37 +34,52 @@ de aprender a partir de dados disponíveis.
 Vamos tentar desenvolver um pouco a ideia por trás da aprendizagem de máquina, que faz
 parte da área chamada de inteligência artificial (AI, do inglês, IA).
 
-O estado de um objeto em um dado momento é definido por seus dados.
-Existem vários tipos de dados, como, numéricos, palavras, outros objetos, símbolos.
-Nos interessam aqui os dados simbólicos. Na verdade, podemos definir códigos para traduzir
-símbolos em outros símbolos. Computadores utilizam apenas alfabeto binário.
+O estado de um objeto em um dado momento é definido por seus dados. Existem funções capazes
+de relacionar objetos e seus dados. Isso nos permite, por exemplo, utilizar uma função que
+mapeie um objeto a partir de dados.
 
-Nós realizamos transformações em objetos através da aplicação de funções. Funções mapeiam
-símbolos em outros símbolos. Uma fórmula é uma função. Tomemos por exemplo o famoso teorema
-de Pitágoras, que relaciona os lados de um triângulo retângulo qualquer.
-Ao arbitrar dois lados, podemos aplicar a fórmula obtendo o terceiro. Neste momento
-teremos definido um triângulo retângulo em um modelo simbólico. Obtivemos um objeto a partir
-da aplicação da fórmula em alguns dados. Esta é uma ação típica que somos capazes de realizar
-por ter aprendido a fórmula.
+Tomemos por exemplo o famoso teorema de Pitágoras, que relaciona os lados de um triângulo
+retângulo qualquer. Ao arbitrar dois lados, podemos aplicar a fórmula obtendo o terceiro.
+Neste momento teremos definido um triângulo retângulo em um modelo simbólico. Obtivemos um
+objeto a partir da aplicação da fórmula em alguns dados. Esta é uma ação típica que somos
+capazes de realizar, por exemplo, por ter aprendido a fórmula.
 
-Coloque-se agora um pouco no lugar de Pitágoras antes de haver desenvolvido seu teorema.
-Ele possuía dados, valores de triângulos retângulos. Mas não havia ainda desenvolvido a
-função que relacionava estes dados. Sua tarefa, foi portanto, obter a função a
-partir dos dados. Uma fórmula é composta de uma sequência de operações, que transformam os dados.
+Podemos construir um código de computador capaz de aplicar o teorema de Pitágoras, operar dados,
+e então definir e avaliar as propriedades de triângulos retângulos. Esta abordagem é possível
+a partir do fato de que o teorema de Pitágoras é conhecido. Mas, que tal tentar fazer o processo
+ao contrário?
+A ideia seria a partir de dados, tentar obter a fórmula. Na verdade, foi isto o que Pitágoras
+fez. E é a proposta da aprendizagem de máquina.
 
 Podemos dizer que a ação de um programa de aprendizagem automática é desenvolver novas fórmulas
 a partir de dados. Uma abordagem pode ser a de criar uma função que opera de alguma forma em
-todos os dados disponíveis, de vários objetos de uma mesma classe. Se eles forem triângulos
-retângulos, neste caso, criemos uma função que opera em todos os catetos, por exemplo. Estas
-operações podem ser inicialmente arbitrarias. Afinal, desconhecemos as operações verdadeiras.
+todos ou parte dos dados disponíveis, de vários objetos de uma mesma classe. Se eles forem
+triângulos retângulos, neste caso, criemos uma função que opera em todos os catetos, por exemplo.
+Estas operações teriam que ser inicialmente arbitrarias. Afinal, as operações verdadeiras são
+desconhecidas.
 
 Num passo seguinte, aplicamos nossa fórmula a dados de catetos. Muito provavelmente esta fórmula
 criada ao acaso vai errar ao tentar relacioná-los com suas hipotenusas. Verificamos então o quão
 errado a fórmula está, comparado o valor da hipotenusa calculada com o valor da hipotenusa
-verdadeira. Desta diferença obtemos o valor de erro. Este valor pode ser usado para realizar um
-refinamento na fórmula. Repetimos o processo, tentando obter um erro cada vez menor. Eventualmente
-vamos obter uma fórmula exata.
-Será que Pitágoras poderia ter sido um programa de computador? :flushed:
+verdadeira. Desta diferença observada procuramos obter o que chamamos de valor de erro. Este valor
+pode ser usado para realizar, aplicando diversas abordagens, oriundas de conhecimento matemático,
+um refinamento na fórmula. Em seguida repetimos o processo, tentando obter um erro cada vez menor.
+Eventualmente é possível obter uma fórmula exata. E é a isso que chamamos de aprendizagem
+automática. Será que Pitágoras poderia ter sido um programa de computador? :flushed:
+
+### Tipos de aprendizagem
+
+Normalmente dividimos a aprendizagem automática em três tipos básicos:
+
+* **Supervisionada:** Os dados de entrada possuem uma solução conhecida. Neste caso é possível
+verificar a solução aprendida com a solução esperada.
+
+* **Não Supervisionada:** Os dados de entrada não possuem uma solução conhecida. Neste caso é
+comum buscar características comuns nos dados dos objetos, e ir agrupando estes objetos em torno
+destas características.
+
+* **Com reforço ou aprendizagem profunda:** É quando os dados possuem informações de um ambiente,
+aonde uma sequência de ações é possível. Jogos de computador são um exemplo de ambiente.
 
 ### Aplicações
 

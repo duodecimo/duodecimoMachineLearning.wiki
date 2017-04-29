@@ -1,16 +1,21 @@
-﻿# Aprendizagem de Máquina
+---
+layout: page
+mathjax: true
+permalink: wiki/Inicio/
+---﻿
+# Aprendizagem de Máquina
 
 ***
 
 ## Tabela de conteúdo:
 
-1. [[Inicio | Inicio]]
+1. [Inicio](duodecimo.github.io/duodecimoMachineLearning/Inicio/)
 
-1. [[Como utilizar o conjunto de dados CIFAR-10| cifar10Como]]
+1. [Como utilizar o conjunto de dados CIFAR-10](duodecimo.github.io/duodecimoMachineLearning/wiki/cifar10Como/)
 
-1. [[O algoritmo do vizinho mais próximo| vizinhoMaisProximo]]
+1. [O algoritmo do vizinho mais próximo](duodecimo.github.io/duodecimoMachineLearning/wiki/vizinhoMaisProximo/)
 
-1. [[Clonar o projeto no NetBeans IDE| https://github.com/duodecimo/duodecimoMachineLearning/wiki/clonarProjetoNetbeansIDE]]
+1. [Clonar o projeto no NetBeans IDE](duodecimo.github.io/duodecimoMachineLearning/wiki/clonarProjetoNetbeansIDE/)
 
 ------------
 ![IA aprendendo](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/assets/images/aiLearning.png)

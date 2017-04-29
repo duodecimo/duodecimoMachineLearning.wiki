@@ -25,7 +25,7 @@ Aprendizagem de máquina, também chamada de aprendizagem automática, de acordo
 
 Andrew NG parece preferir dizer:
 >sem terem sido **aparentemente** especificamente programados.
->[Coursera, Machine Learning] (https://pt.coursera.org/learn/machine-learning), [Andrew NG Homepage](http://www.andrewng.org/)
+>[Coursera, Machine Learning](https://pt.coursera.org/learn/machine-learning), [Andrew NG Homepage](http://www.andrewng.org/)
 
 O entendimento sobre aprendizagem de máquina que desejamos construir aqui é um que seja
 capaz de nos ajudar a planejar e executar programas de computador que realizem a tarefa
@@ -44,6 +44,7 @@ Neste momento teremos definido um triângulo retângulo em um modelo simbólico.
 objeto a partir da aplicação da fórmula em alguns dados. Esta é uma ação típica que somos
 capazes de realizar, por exemplo, por ter aprendido a fórmula.
 
+**Quando ensinamos ao computador:**
 Podemos construir um código de computador capaz de aplicar o teorema de Pitágoras, operar dados,
 e então definir e avaliar as propriedades de triângulos retângulos. Esta abordagem é possível
 a partir do fato de que o teorema de Pitágoras é conhecido. Mas, que tal tentar fazer o processo
@@ -51,6 +52,7 @@ ao contrário?
 A ideia seria a partir de dados, tentar obter a fórmula. Na verdade, foi isto o que Pitágoras
 fez. E é a proposta da aprendizagem de máquina.
 
+**Quando o computador aprende:**
 Podemos dizer que a ação de um programa de aprendizagem automática é desenvolver novas fórmulas
 a partir de dados. Uma abordagem pode ser a de criar uma função que opera de alguma forma em
 todos ou parte dos dados disponíveis, de vários objetos de uma mesma classe. Se eles forem
@@ -132,11 +134,11 @@ a partir de suas imagens, e aonde só existe uma classificação correta, as dem
 Em um jogo existe o cenário e um conjunto de ações disponíveis, executáveis através de dispositivos como
 o mouse ou teclado. O jogador, seja pessoa ou máquina, tem um objetivo: ganhar o jogo!
 O problema é que quase nunca existe apenas uma ação correta. O jogador pode ir em frente, virar a esquerda,
-virar a direita ... e isso nã faz diferença imediata. Só após executar um numero nem sempre pequeno de ações,
+virar a direita ... e isso não faz diferença imediata. Só após executar um numero nem sempre pequeno de ações,
 as consequências começam a aparecer. Para aprender a jogar, um programa tem que ser capaz de experimentar
 e avaliar o resultado de longas tomadas de decisão.
 
-## Aprendizagem pela obervação
+## Aprendizagem de máquina, uma nova fronteira
 
 Podemos dizer que a aprendizagem de máquina se situa na fronteira da computação e da estatística.
 A estatística é um ramo da matemática especializada em coletar, observar, classificar e determinar ações através
@@ -146,35 +148,33 @@ Aprender por observação demanda quantidades muito grandes de dados históricos
 o que deve ser feito, com exemplos tanto de sucessos, como de fracassos.
 
 Uma observação aqui, com relação a graduação de engenharia da computação, é que naturalmente são cursos que estudam
-computação e estatística, e se dedicam bastante ao estudo da matemática.
+computação e estatística, e se dedicam bastante ao estudo da matemática. São portanto alunos que naturalmente
+adquirem uma base adequada, incluindo a habilidade de programar computadores, para estudar aprendizagem automática.
 
-## Classificando objetos
+## Anatomia da aprendizagem
 
-Olhe por exemplo uma criança pequena. Alguém aponta um objeto para ela e diz algo como: "Olhe, um au-au!",
-ou então, - "Ali, um carro!", e assim por diante. Algum tempo depois, a criança começa a mencionar o nome dos objetos
-quando os vê. A criança aprendeu o nome dos objetos e é capaz de classificá-los com sucesso até certo ponto.
+Vejamos o exemplo de uma criança pequena aprendendo. Alguém aponta um objeto para ela e diz algo como:
+"Olhe, um au-au!", ou então, - "Ali, um carro!", e assim por diante. Algum tempo depois, a criança começa a
+mencionar o nome destes objetos quando os vê. A criança aprendeu o nome dos objetos e é capaz de classificá-los com
+sucesso até certo ponto.
 
 Alguns aspectos do processo de aprendizagem podem ser destacados:
 
 * **Mostrar e rotular**. Alguém apenas precisa mostrar e rotular (informar o nome) do objeto.
-* **Sem destaque para as caracterãsticas**.  Não é necessário ensinar quais as características do objeto que devem ser
+* **Sem destaque para as características**.  Não é necessário ensinar quais as características do objeto que devem ser
 utilizadas na classificação. E mesmo assim funciona. Não se tenta explicar a uma criança pequena o que é um carro,
 como ele funciona, o que é o motor, combustível, dizer que tem rodas, como funcionam as rodas ... ela ainda não está
 preparada para adquirir estes conceitos. Espera-se que ela aprenda apenas vendo e ouvindo o nome.
-* **Aprendizagem capaz de ser generalizada**. A criança consegue, após o devido tempo, classificar com relativo sucesso
-objetos diferentes de uma mesma classe. Não é necessário ensinar separadamente cada carro, como o carro da famãlia dela,
-o do vizinho, o de cada pessoa. Ela vai generalizando, sendo capaz de saber que é um carro, sem ter sido especificamente
-instruída a fazer isso, várias marcas e modelos de carro, com tamanho, forma e cores diferentes. Mesmo havendo
-diferenças, ela reconhece e classifica os objetos como carros, identifica como au-au cachorros diferentes,
-de raça, de aparência diferentes.
+* **Aprendizagem capaz de ser generalizada**. A criança consegue, aprendendo a classificar os objetos apontados,
+a classificar também novos objetos do mesmo tipo mas que não tinham sido avistados antes.
 
 ## Podem computadores classificar objetos a partir da observação de imagens, como as pessoas fazem?
 
 Código de computador são conjuntos de instruções. As instruções são estritas e simples, são operações matemáticas
 aplicadas a dados numéricos. Por exemplo, - "some isto e armazene ali", - "compare estes e decida o que fazer
-baseado no resultado", - "repita estas operações até que ...", e assim por diante. Não é uma tarefa difãcil ensinar
+baseado no resultado", - "repita estas operações até que ...", e assim por diante. Não é uma tarefa difícil ensinar
 uma criança a reconhecer um carro, é só apontar e dar o nome. Mas talvez não seja tão fácil ensinar um computador
-a fazer o mesmo através de instruções especãficas de computador. Estes aspectos serão aprofundados e discutidos
+a fazer o mesmo através de instruções específicas de computador. Estes aspectos serão aprofundados e discutidos
 na evolução deste texto. Mas por ora, podemos considerar a dificuldade que teríamos de expressar as propriedades
 (ou características) dos componentes de um carro que permitissem seu correto reconhecimento e classificação:
 Tem que ter esta cor, tem que ter esta forma, etc, e ao dizermos isto para alguém que nunca viu um carro,
@@ -193,9 +193,9 @@ pensando em outra coisa. Podemos resumir isso como: Sabemos fazer, mas não sabe
 
 Cientistas da computação utilizam várias abordagens para realizar reconhecimento de objetos, no campo mais geral
 da inteligência artificial. Houve algum sucesso na utilização de segmentação de um objeto em suas características
-(propriedades), mas com pouco efeito generalizado. Aã é que o aprendizado automático tem recebido esforços
+(propriedades), mas com pouco efeito generalizado. É é que o aprendizado automático tem recebido esforços
 de desenvolvimento, e tem apresentado alguns resultados promissores. Vamos aprender que um algoritmo de reconhecimento
-realiza seu trabalho selecionando algumas caracterãsticas. A partir delas, criam novas características, como uma
+realiza seu trabalho selecionando algumas características. A partir delas, criam novas características, como uma
 nova geração, evoluída, com novos indivíduos, mais fortes, que herdam das características da geração anterior.
 Neste momento, não temos mais ideia exata de quais são as características selecionadas.
 Provavelmente, um grande número, e também, uma grande combinação delas.
@@ -239,38 +239,65 @@ Deslocar a linha separadora permite melhor resultado, como mostra a Figura 4.
 | :---:    | :---:    | :---:    | :---:    |
 | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|width=200px|height=200px|align=center|alt=clusters01]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation02.png|width=200px|height=200px|alt=clusters02]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation03.png|width=200px|height=200px|align=center|alt=clusters03]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation04.png|width=200px|height=200px|align=center|alt=clusters04]] |
 
-Para posicionar a reta convenientemente separando os pontos de cores diferentes, precisamos em primeiro lugar definir uma equação de uma reta no plano cartesiano.
+Para posicionar a reta convenientemente separando os pontos de cores diferentes, precisamos em
+primeiro lugar definir uma equação de uma reta no plano cartesiano.
 
 A equação geral da reta: **ax + by + c = 0**.
 
-Se você escolher originalmente uma reta que fica exatamente sobre um dos eixos cartesianos, para deslocá-la de forma que separe os pontos de cores diferentes, você deseja fazer dois tipos de operação geométrica, rotação e translação. Rotação, com diz o nome, faz a reta rodar mudando de ângulo com relação aos eixos cartesianos **X** e **Y**. Alterar os valores das constantes **a** e **b** na equação geral da reta causa rotação.
+Se você escolher originalmente uma reta que fica exatamente sobre um dos eixos cartesianos, para deslocá-la de forma que
+separe os pontos de cores diferentes, você deseja fazer dois tipos de operação geométrica, rotação e translação. Rotação,
+com diz o nome, faz a reta rodar mudando de ângulo com relação aos eixos cartesianos **X** e **Y**. Alterar os valores
+das constantes **a** e **b** na equação geral da reta causa rotação.
 Mas só mudando a rotação, a reta sempre passa sempre pela origem, ou seja, pelos pontos **x=0** e **y=0**.
 Para transladar a reta, alteramos a constante **c**. Se **c** é diferente de zero, a reta não passa pela origem.
 
 Continuemos pensando. Se os objetos estão em dois grupamentos distintos, uma reta pode separá-los.
-A medida em que se misturarem, podemos precisar de uma linha curva. Na verdade, a reta pode ser considerada como um caso especial de uma curva, no sentido que poderíamos definir uma reta com a equação da curva.
+A medida em que se misturarem, podemos precisar de uma linha curva. Na verdade, a reta pode ser considerada
+como um caso especial de uma curva, no sentido que poderíamos definir uma reta com a equação da curva.
 
-Outra possibilidade é traçar retas e curvas para separar três ou mais tipos de objetos. Vamos usar o termo linhas. Dadas linhas suficientes, podemos separar qualquer quantidade de objetos diferentes num plano.
+Outra possibilidade é traçar retas e curvas para separar três ou mais tipos de objetos. Vamos usar o termo linhas.
+Dadas linhas suficientes, podemos separar qualquer quantidade de objetos diferentes num plano.
 
 ### três dimensões
 
-Linhas não são suficientes para separar objetos em três dimensões. Para prosseguir com este pensamento, vamos propor utilizar sacos. Só que não podemos pegar os objetos e simplesmente colocar em sacos diferentes, um para cada tipo de objeto. Ao fazer isso, estaríamos mudando a posição dos objetos. O que queremos é mudar a posição dos sacos. Vamos então imaginar um saco muito especial: tem que ser flexível, de forma que possamos ir esticando e fazendo a boca dele envolver cada objeto do tipo que ele separa, quando a boca do saco passar por todos os objetos, damos um nó fechando-a. Com sacos suficientes, podemos separar qualquer quantidade de objetos em um espaãço de três dimensões. Mas, qual o material para este tipo de saco? Afinal, quanto mais tipos de objetos e quão mais espalhados eles tiverem, mais flexível o saco precisa ser para podermos realizar a tarefa, temos que ir esticando, esticando. Poderia ser látex? Bom, látex é flexível, mas tem limites. Se esticar demais, pode rasgar. Como só estamos imaginando, vamos então imaginar um novo tipo de material: espacex, feito de espaço, de tecido temporal. Esticando nossos sacos de espacex tranquilamente poderíamos separar todos os objetos. Mesmo se forem os planetas e as estrelas. E as equações? Sim, é possível perfeitamente definir uma equação com três dimensões para o saco de espacex que permita verificar, dadas as coordenadas espaciais em três dimensões de um objeto, em qual saco ele está. É só uma operação geométrica. Claro que pode ficar muito complexa, mas pode perfeitamente ser calculado.
+Linhas não são suficientes para separar objetos em três dimensões. Para prosseguir com este pensamento, vamos propor
+utilizar sacos. Só que não podemos pegar os objetos e simplesmente colocar em sacos diferentes, um para cada tipo de objeto.
+Ao fazer isso, estaríamos mudando a posição dos objetos. O que queremos é mudar a posição dos sacos. Vamos então imaginar
+um saco muito especial: tem que ser flexível, de forma que possamos ir esticando e fazendo a boca dele envolver cada objeto 
+do tipo que ele separa, quando a boca do saco passar por todos os objetos, damos um nó fechando-a. Com sacos suficientes,
+podemos separar qualquer quantidade de objetos em um espaço de três dimensões. Mas, qual o material para este tipo de saco?
+Afinal, quanto mais tipos de objetos e quão mais espalhados eles tiverem, mais flexível o saco precisa ser para podermos
+realizar a tarefa, temos que ir esticando, esticando. Poderia ser látex? Bom, látex é flexível, mas tem limites. Se esticar
+demais, pode rasgar. Como só estamos imaginando, vamos então imaginar um novo tipo de material: espacex, feito de espaço, de
+tecido temporal. Esticando nossos sacos de espacex tranquilamente poderíamos separar todos os objetos. Mesmo se forem os
+planetas e as estrelas. E as equações? Sim, é possível perfeitamente definir uma equação com três dimensões para o saco de
+espacex que permita verificar, dadas as coordenadas espaciais em três dimensões de um objeto, em qual saco ele está. É só uma
+operação geométrica. Claro que pode ficar muito complexa, mas pode perfeitamente ser calculado.
 
 ### quatro dimensões
 
 Agora que começa a ficar interessante. Nós vemos o mundo em três dimensões, pelo menos aparentemente.
-Para preparar a imaginação, seria bastante útil ler o livro [Flatland: A Romance of Many Dimensions by Edwin Abbott Abbott](http://www.gutenberg.org/ebooks/97). (Estamos informando o link em inglês no [Project Gutenberg](http://www.gutenberg.org/) que é um site onde podemos encontrar livros que caíram no domínio público, sem restrições e sem custo. Os livros são oferecidos em muitos formatos, como texto, html, para leitores como kindle ou epub. Existem às vezes traduções para outros idiomas. é só verificar).
+Para preparar a imaginação, seria bastante útil ler o livro
+[Flatland: A Romance of Many Dimensions by Edwin Abbott Abbott](http://www.gutenberg.org/ebooks/97).
+(Estamos informando o link em inglês no [Project Gutenberg](http://www.gutenberg.org/) que é um site onde podemos encontrar
+livros que caíram no domínio público, sem restrições e sem custo. Os livros são oferecidos em muitos formatos, como texto, html,
+para leitores como kindle ou epub. Existem às vezes traduções para outros idiomas. é só verificar).
 
-Em uma ocasião o matemático Riemann, discípulo de Gauss, considerado um dos maiores matemáticos de todos os tempos, demonstrou em um artigo o cálculo da diagonal do cubo com quatro dimensões, denominado de tesseract.
+Em uma ocasião o matemático Riemann, discípulo de Gauss, considerado um dos maiores matemáticos de todos os tempos, demonstrou em
+um artigo o cálculo da diagonal do cubo com quatro dimensões, denominado de tesseract.
 
 ![tesseract](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/tesseract.png)
 
-Na verdade, podemos com cálculos geométricos calcular e verificar em quais sacos de espacex se encontram objetos definidos em quatro dimensões. Apenas o cálculo é bem mais complexo que o cálculo com três dimensões. Porém, só o que aumenta é o número de operações necessárias, daí a complexidade. As operações em si são basicamente as mesmas.
+Na verdade, podemos com cálculos geométricos calcular e verificar em quais sacos de espacex se encontram objetos definidos em quatro
+dimensões. Apenas o cálculo é bem mais complexo que o cálculo com três dimensões. Porém, só o que aumenta é o número de operações
+necessárias, daí a complexidade. As operações em si são basicamente as mesmas.
 
 ### múltiplas dimensões
 
 Finalizando o exercício de imaginação, o cálculo pode ser feito para sacos de espacex em quantas dimensões desejarmos.
-Na verdade, a verdadeira dificuldade com que precisamos lidar para realizar a separação de dados perfeita, em múltiplas dimensões (considere que as informações que podemos obter sobre, por exemplo, um filme, como gênero, subgêneros, atores, opiniões, crítica, duração, ano em que foi feito, prêmios, etc, cada uma é uma dimensão), a verdadeira dificuldade é a quantidade de operações que temos que realizar.
+Na verdade, a verdadeira dificuldade com que precisamos lidar para realizar a separação de dados perfeita, em múltiplas dimensões
+(considere que as informações que podemos obter sobre, por exemplo, um filme, como gênero, subgêneros, atores, opiniões, crítica, duração,
+ano em que foi feito, prêmios, etc, cada uma é uma dimensão), a verdadeira dificuldade é a quantidade de operações que temos que realizar.
 
 Os computadores evoluíram e evoluem em sua capacidade de realizar grandes quantidades de cálculos.
 Discutiremos a seguir como a evolução dos computadores impacta a capacidade de maior aprendizagem dos programas de aprendizagem automática.

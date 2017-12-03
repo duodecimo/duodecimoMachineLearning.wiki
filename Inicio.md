@@ -1,27 +1,23 @@
----
-layout: page
-mathjax: true
-permalink: wiki/Inicio/
----﻿
-
-# Aprendizagem de Máquina
-
-***
-
-## Tabela de conteúdo:
-
-1. [Inicio](duodecimo.github.io/duodecimoMachineLearning/Inicio/)
-
-1. [Como utilizar o conjunto de dados CIFAR-10](duodecimo.github.io/duodecimoMachineLearning/wiki/cifar10Como/)
-
-1. [O algoritmo do vizinho mais próximo](duodecimo.github.io/duodecimoMachineLearning/wiki/vizinhoMaisProximo/)
-
-1. [Clonar o projeto no NetBeans IDE](duodecimo.github.io/duodecimoMachineLearning/wiki/clonarProjetoNetbeansIDE/)
-
-------------
-![IA aprendendo](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/assets/images/aiLearning.png)
+<div class="fig figcenter fighighlight">
+  <img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/aiLearning.png" width = "300" height="300">
+  <div class="figcaption">Figura 1: Produzida com o Autodraw, que usa aprendizado de máquina.</div>
+</div>
 
 ## Introdução
+
+
+
+Tabela de Conteúdos:
+
+- [Especificamente programado ou não?](#espProgramado)
+- [Tipos de aprendizagem](#tipaprend)
+- [Aplicações](#aplics)
+- [Aprendizagem de máquina, uma nova fronteira](#novfront)
+- [Anatomia da aprendizagem](#anataprend)
+- [Podem computadores classificar objetos a partir da observação de imagens, como as pessoas fazem?](#podemcomp)
+- [Separar para classificar](#sepclass)
+
+> Dica: Após visitar um link da tabela de conteúdos, utilize a tecla de retorno do seu navegador para voltar para a tabela.
 
 
 Aprendizagem de máquina, também chamada de aprendizagem automática, de acordo com Arthur Samuel em 1959, 
@@ -31,11 +27,17 @@ Aprendizagem de máquina, também chamada de aprendizagem automática, de acordo
 
 Andrew NG parece preferir dizer:
 >sem terem sido **aparentemente** especificamente programados.
->[Coursera, Machine Learning](https://pt.coursera.org/learn/machine-learning), [Andrew NG Homepage](http://www.andrewng.org/)
+>[Coursera, Machine Learning](https://pt.coursera.org/learn/machine-learning), 
+[Andrew NG Homepage](http://www.andrewng.org/)
 
 O entendimento sobre aprendizagem de máquina que desejamos construir aqui é um que seja
 capaz de nos ajudar a planejar e executar programas de computador que realizem a tarefa
 de aprender a partir de dados disponíveis.
+
+
+<a name='espProgramado'></a>
+
+### Especificamente programado ou não?
 
 Vamos tentar desenvolver um pouco a ideia por trás da aprendizagem de máquina, que faz
 parte da área chamada de inteligência artificial (AI, do inglês, IA).
@@ -44,36 +46,39 @@ O estado de um objeto em um dado momento é definido por seus dados. Existem fun
 de relacionar objetos e seus dados. Isso nos permite, por exemplo, utilizar uma função que
 mapeie um objeto a partir de dados.
 
-Tomemos por exemplo o famoso teorema de Pitágoras, que relaciona os lados de um triângulo
-retângulo qualquer. Ao arbitrar dois lados, podemos aplicar a fórmula obtendo o terceiro.
-Neste momento teremos definido um triângulo retângulo em um modelo simbólico. Obtivemos um
-objeto a partir da aplicação da fórmula em alguns dados. Esta é uma ação típica que somos
-capazes de realizar, por exemplo, por ter aprendido a fórmula.
+Tomemos como exemplo a equação de uma reta:  
 
-**Quando ensinamos ao computador:**
-Podemos construir um código de computador capaz de aplicar o teorema de Pitágoras, operar dados,
-e então definir e avaliar as propriedades de triângulos retângulos. Esta abordagem é possível
-a partir do fato de que o teorema de Pitágoras é conhecido. Mas, que tal tentar fazer o processo
-ao contrário?
-A ideia seria a partir de dados, tentar obter a fórmula. Na verdade, foi isto o que Pitágoras
-fez. E é a proposta da aprendizagem de máquina.
+$$
+y = ax + b.
+$$  
 
-**Quando o computador aprende:**
-Podemos dizer que a ação de um programa de aprendizagem automática é desenvolver novas fórmulas
-a partir de dados. Uma abordagem pode ser a de criar uma função que opera de alguma forma em
-todos ou parte dos dados disponíveis, de vários objetos de uma mesma classe. Se eles forem
-triângulos retângulos, neste caso, criemos uma função que opera em todos os catetos, por exemplo.
-Estas operações teriam que ser inicialmente arbitrarias. Afinal, as operações verdadeiras são
-desconhecidas.
+Definimos uma determinada reta ao determinarmos o valor de seus parâmetros, $$a$$ e $$b$$, 
+como por exemplo a reta $$r$$, cuja equação é $$y = 2x + 3$$.
+Podemos programar uma função em um computador para desenhar a reta $$r$$. Este seria um 
+exemplo de especificamente programado (para desenhar a reta $$r$$, dada a equação de $$r$$).  
 
-Num passo seguinte, aplicamos nossa fórmula a dados de catetos. Muito provavelmente esta fórmula
-criada ao acaso vai errar ao tentar relacioná-los com suas hipotenusas. Verificamos então o quão
-errado a fórmula está, comparado o valor da hipotenusa calculada com o valor da hipotenusa
-verdadeira. Desta diferença observada procuramos obter o que chamamos de valor de erro. Este valor
-pode ser usado para realizar, aplicando diversas abordagens, oriundas de conhecimento matemático,
-um refinamento na fórmula. Em seguida repetimos o processo, tentando obter um erro cada vez menor.
-Eventualmente é possível obter uma fórmula exata. E é a isso que chamamos de aprendizagem
-automática. Será que Pitágoras poderia ter sido um programa de computador? :flushed:
+Podemos, ao invés disto, programar um computador para aprender a equação de $$r$$ sem ter
+sido especificamente programado com ela. Apenas pode receber alguns pontos de $$r$$ (dados).
+Como não conhece a equação de $$r$$, este programa _inventa_ uma, por exemplo, $$y = 5x + 7$$.
+Em seguida, ele testa a equação com os pontos que tem, entrando com o valor de $$y$$ do 
+ponto na equação inventada, e obtendo $$x$$. Naturalmente, como a equação está errada, o
+$$x$$ obtido vai ser diferente do $$x$$ real. Digamos então que o programa _inventa_ novos 
+valores para os parâmetros da reta, e testa de novo. Eventualmente, ele pode acertar 
+e neste momento ele "aprendeu" sozinho a equação da reta $$r$$.  
+Evidentemente o exemplo acima é apenas uma forma de explicar a abordagem de aprendizado.
+Em programas de aprendizagem automática reais, em geral não se busca aprender uma
+fórmula tão específica como a equação de uma reta, mas sim, utiliza-se estruturas mais
+genéricas como redes neurais ou convolucionais. E também, não se busca otimizar parâmetros
+por adivinhação, mas utiliza-se técnicas sofisticadas, como regressão ou gradiente descendente,
+aonde o erro de cada tentativa auxilia no cálculo de novos parâmetros, caminhando para
+a solução real.
+
+Pensamento: Será que Pitágoras, que criou o famoso teorema com seu nome, $$a^2 = b^2 + c^2$$,
+que relaciona os lados de um triângulo retângulo qualquer, poderia ter sido um programa
+de computador?
+![flushed](https://github.global.ssl.fastly.net/images/icons/emoji/flushed.png?v5)
+
+<a name='tipaprend'></a>
 
 ### Tipos de aprendizagem
 
@@ -89,11 +94,14 @@ destas características.
 * **Com reforço ou aprendizagem profunda:** É quando os dados possuem informações de um ambiente,
 aonde uma sequência de ações é possível. Jogos de computador são um exemplo de ambiente.
 
+<a name='aplics'></a>
+
 ### Aplicações
 
 Aprendizagem de máquina pode ser aplicada em várias atividades, vejamos alguns exemplos, dentre muitos existentes.
 
-* **Sistemas de recomendação** :+1: . Utilizados por sites de venda, como a Amazon, para recomendar compras
+* **Sistemas de recomendação** ![+1](https://github.global.ssl.fastly.net/images/icons/emoji/+1.png?v5).
+Utilizados por sites de venda, como a Amazon, para recomendar compras
 baseadas nas escolhas dos usuários comparados mutuamente. Ou em serviços de _stream_, como o Netflix ou o Prime.
 Observem a complexidade de considerar que, ao classificar o filme A como um bom filme, o usuário deverá gostar
 também do filme B. Ora, apesar de podermos classificar um filme pelo gênero (ação, romance, etc), a qualidade de
@@ -102,7 +110,8 @@ do diretor, os atores, seus desempenhos, o estilo da narrativa. E ainda é preci
 gostos semelhantes, e desta forma poder recomendar um filme que o usuário A gostou para o usuário B.
 Em síntese, são muitos fatores a considerar.
 
-* **Carros semi e auto dirigíveis** :car:. Empresas como o Google, Tesla, Uber, para mencionar algumas, já
+* **Carros semi e auto dirigíveis** ![car](https://github.global.ssl.fastly.net/images/icons/emoji/car.png?v5).
+Empresas como o Google, Tesla, Uber, para mencionar algumas, já
 estão testando, na prática em em tempo real,  carros semi ou auto dirigíveis, em algumas cidades.
 Dirigir é uma atividade complexa, que precisa levar em consideração um grande número de fatores.
 Um programa de computador que deseja _aprender_ a dirigir, de maneira semelhante a como uma pessoa aprende,
@@ -120,7 +129,8 @@ observando filmes de alguém dirigindo, e depois simular o ato de dirigir começ
 até conseguir igualar, e até mesmo ter desempenho melhor do que os motoristas observados.
 Isto seria um programa aprendendo algo sem ter sido especificamente, exatamente instruído sobre o que fazer.
 
-* **Diagnóstico de enfermidades, como o câncer** :hospital:. Muitas doenças graves, se diagnosticadas a tempo,
+* **Diagnóstico de enfermidades, como o câncer** ![car](https://github.global.ssl.fastly.net/images/icons/emoji/hospital.png?v5).
+Muitas doenças graves, se diagnosticadas a tempo,
 podem ser tratadas com mais eficiência, evitando danos mais graves e óbitos precoces. Recentemente uma série
 de televisão chamada **House** fez bastante sucesso. Mostrava as atividades de uma equipe especializada em
 diagnóstico de um grande hospital. O foco da série era a grande dificuldade de diagnosticar certas patologias.
@@ -129,10 +139,12 @@ aprender tudo que seria bom saber. Um programa de computador capaz de aprender, 
 pode atingir níveis de conhecimentos sem precedentes. Programas de aprendizagem automática têm frequentemente
 ultrapassado a eficiência de pessoas em várias situações e abordagens.
 
-* **Detecção de atividades fraudulentas na Internet** :smiling_imp:. Sites de serviços, como bancos, sites de venda,
+* **Detecção de atividades fraudulentas na Internet** ![car](https://github.global.ssl.fastly.net/images/icons/emoji/smiling_imp.png?v5).
+Sites de serviços, como bancos, sites de venda,
 são muito visados por fraudadores. Programas que podem aprender a identificar ações fraudulentas possuem grande demanda.
 
-* **Jogos** :game_die:. Programas de aprendizagem automática têm apresentado resultados expressivos aprendendo
+* **Jogos** ![car](https://github.global.ssl.fastly.net/images/icons/emoji/game_die.png?v5).
+Programas de aprendizagem automática têm apresentado resultados expressivos aprendendo
 jogos, como xadrez e go. São utilizados com grande sucesso em jogos desenvolvidos para computadores, onde a
 informação deve ser obtida através de imagens e dados do ambiente virtual.
 Jogos exigem uma forma de aprendizagem especial, diferente de, por exemplo, aprender a classificar objetos
@@ -143,6 +155,8 @@ O problema é que quase nunca existe apenas uma ação correta. O jogador pode i
 virar a direita ... e isso não faz diferença imediata. Só após executar um numero nem sempre pequeno de ações,
 as consequências começam a aparecer. Para aprender a jogar, um programa tem que ser capaz de experimentar
 e avaliar o resultado de longas tomadas de decisão.
+
+<a name='novfront'></a>
 
 ## Aprendizagem de máquina, uma nova fronteira
 
@@ -156,6 +170,8 @@ o que deve ser feito, com exemplos tanto de sucessos, como de fracassos.
 Uma observação aqui, com relação a graduação de engenharia da computação, é que naturalmente são cursos que estudam
 computação e estatística, e se dedicam bastante ao estudo da matemática. São portanto alunos que naturalmente
 adquirem uma base adequada, incluindo a habilidade de programar computadores, para estudar aprendizagem automática.
+
+<a name='anataprend'></a>
 
 ## Anatomia da aprendizagem
 
@@ -173,6 +189,8 @@ como ele funciona, o que é o motor, combustível, dizer que tem rodas, como fun
 preparada para adquirir estes conceitos. Espera-se que ela aprenda apenas vendo e ouvindo o nome.
 * **Aprendizagem capaz de ser generalizada**. A criança consegue, aprendendo a classificar os objetos apontados,
 a classificar também novos objetos do mesmo tipo mas que não tinham sido avistados antes.
+
+<a name='podemcomp'></a>
 
 ## Podem computadores classificar objetos a partir da observação de imagens, como as pessoas fazem?
 
@@ -206,6 +224,8 @@ nova geração, evoluída, com novos indivíduos, mais fortes, que herdam das ca
 Neste momento, não temos mais ideia exata de quais são as características selecionadas.
 Provavelmente, um grande número, e também, uma grande combinação delas.
 Não necessariamente algo evidente como rodas, cantos e para-brisas.
+
+<a name='sepclass'></a>
 
 ## Separar para classificar
 
@@ -243,7 +263,7 @@ Deslocar a linha separadora permite melhor resultado, como mostra a Figura 4.
 
 | Figura 1 | Figura 2 | Figura 3 | Figura 4 |
 | :---:    | :---:    | :---:    | :---:    |
-| [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation01.png|width=200px|height=200px|align=center|alt=clusters01]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation02.png|width=200px|height=200px|alt=clusters02]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation03.png|width=200px|height=200px|align=center|alt=clusters03]] | [[https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/cartesianClustersSeparation04.png|width=200px|height=200px|align=center|alt=clusters04]] |
+| <img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/cartesianClustersSeparation01.png" height="200" width="200"> | <img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/cartesianClustersSeparation02.png" height="200" width="200"> | <img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/cartesianClustersSeparation03.png" height="200" width="200"> | <img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/cartesianClustersSeparation04.png" height="200" width="200"> |
 
 Para posicionar a reta convenientemente separando os pontos de cores diferentes, precisamos em
 primeiro lugar definir uma equação de uma reta no plano cartesiano.
@@ -292,7 +312,7 @@ para leitores como kindle ou epub. Existem às vezes traduções para outros idi
 Em uma ocasião o matemático Riemann, discípulo de Gauss, considerado um dos maiores matemáticos de todos os tempos, demonstrou em
 um artigo o cálculo da diagonal do cubo com quatro dimensões, denominado de tesseract.
 
-![tesseract](https://github.com/duodecimo/duodecimoMachineLearning/blob/master/images/tesseract.png)
+![tesseract](assets/images/tesseract.png)
 
 Na verdade, podemos com cálculos geométricos calcular e verificar em quais sacos de espacex se encontram objetos definidos em quatro
 dimensões. Apenas o cálculo é bem mais complexo que o cálculo com três dimensões. Porém, só o que aumenta é o número de operações

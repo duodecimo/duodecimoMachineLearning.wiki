@@ -9,10 +9,10 @@ Tabela de Conteúdos:
 - [Especificamente programado ou não?](#especificamente-programado-ou-não)
 - [Tipos de aprendizagem](#tipos-de-aprendizagem)
 - [Aplicações](#aplicações)
-- [Aprendizagem de máquina, uma nova fronteira](#aprendizagem-de-maquina-uma-nova-fronteira)
+- [Aprendizagem de máquina, uma nova fronteira](#aprendizagem-de-maquina)
 - [Anatomia da aprendizagem](#anatomia-da-aprendizagem)
-- [Podem computadores classificar objetos a partir da observação de imagens, como as pessoas fazem?](#podemcomp)
-- [Separar para classificar](#sepclass)
+- [Podem computadores classificar objetos a partir da observação de imagens, como as pessoas fazem?](#podem-computadores-classificar)
+- [Separar para classificar](#separar-para-classificar)
 
 > Dica: Após visitar um link da tabela de conteúdos, utilize a tecla de retorno do seu navegador para voltar para a tabela.
 

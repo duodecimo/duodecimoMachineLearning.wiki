@@ -7,10 +7,10 @@
 Tabela de Conteúdos:
 
 - [Especificamente programado ou não?](#especificamente-programado-ou-não)
-- [Tipos de aprendizagem](#tipaprend)
-- [Aplicações](#aplics)
-- [Aprendizagem de máquina, uma nova fronteira](#novfront)
-- [Anatomia da aprendizagem](#anataprend)
+- [Tipos de aprendizagem](#tipos-de-aprendizagem)
+- [Aplicações](#aplicações)
+- [Aprendizagem de máquina, uma nova fronteira](#aprendizagem-de-maquina-uma-nova-fronteira)
+- [Anatomia da aprendizagem](#anatomia-da-aprendizagem)
 - [Podem computadores classificar objetos a partir da observação de imagens, como as pessoas fazem?](#podemcomp)
 - [Separar para classificar](#sepclass)
 
@@ -30,8 +30,6 @@ Andrew NG parece preferir dizer:
 O entendimento sobre aprendizagem de máquina que desejamos construir aqui é um que seja
 capaz de nos ajudar a planejar e executar programas de computador que realizem a tarefa
 de aprender a partir de dados disponíveis.
-
-<a name='espProgramado'></a>
 
 ### Especificamente programado ou não?
 

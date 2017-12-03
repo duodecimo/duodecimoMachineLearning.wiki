@@ -1,15 +1,12 @@
-<div class="fig figcenter fighighlight">
-  <img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/aiLearning.png" width = "300" height="300">
-  <div class="figcaption">Figura 1: Produzida com o Autodraw, que usa aprendizado de máquina.</div>
-</div>
+#APRENDIZAGEM DE MÁQUINA
+
+![machine learning](https://duodecimo.github.io/duodecimoMachineLearning/assets/images/aiLearning.png)
 
 ## Introdução
 
-
-
 Tabela de Conteúdos:
 
-- [Especificamente programado ou não?](#espProgramado)
+- [Especificamente programado ou não?](#especificamente-programado-ou-não?)
 - [Tipos de aprendizagem](#tipaprend)
 - [Aplicações](#aplics)
 - [Aprendizagem de máquina, uma nova fronteira](#novfront)
@@ -33,7 +30,6 @@ Andrew NG parece preferir dizer:
 O entendimento sobre aprendizagem de máquina que desejamos construir aqui é um que seja
 capaz de nos ajudar a planejar e executar programas de computador que realizem a tarefa
 de aprender a partir de dados disponíveis.
-
 
 <a name='espProgramado'></a>
 

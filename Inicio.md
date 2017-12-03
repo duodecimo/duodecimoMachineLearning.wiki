@@ -1,12 +1,12 @@
 #APRENDIZAGEM DE MÁQUINA
 
-![machine learning](https://duodecimo.github.io/duodecimoMachineLearning/assets/images/aiLearning.png)
+<img src="https://duodecimo.github.io/duodecimoMachineLearning/assets/images/aiLearning.png" width="200">
 
 ## Introdução
 
 Tabela de Conteúdos:
 
-- [Especificamente programado ou não?](#especificamente-programado-ou-não?)
+- [Especificamente programado ou não?](#especificamente-programado-ou-não)
 - [Tipos de aprendizagem](#tipaprend)
 - [Aplicações](#aplics)
 - [Aprendizagem de máquina, uma nova fronteira](#novfront)

@@ -42,9 +42,7 @@ mapeie um objeto a partir de dados.
 
 Tomemos como exemplo a equação de uma reta:  
 
-$$
-y = ax + b.
-$$  
+**y = ax + b.**
 
 Definimos uma determinada reta ao determinarmos o valor de seus parâmetros, $$a$$ e $$b$$, 
 como por exemplo a reta $$r$$, cuja equação é $$y = 2x + 3$$.
